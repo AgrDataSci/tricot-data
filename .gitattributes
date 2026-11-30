@@ -1,1 +1,6 @@
 datasets.csv text eol=lf
+
+# Keep the data paper and its figures out of the GitHub release archive,
+# which is what Zenodo deposits. The dataset DOI holds data only; the paper
+# gets its own DOI through the preprint server and the journal.
+docs/ export-ignore
