@@ -76,7 +76,7 @@
         "null"
       ],
       "description": "One or more flags separated by semicolons",
-      "pattern": "^(derived|direction_inverted|unit_unclear|implausible_yield_per_area|outside_plausible_range|outlier_vs_trial_median|plot_failed|mean_of_replicates|plot_area_assumed|unit_assumed)(;(derived|direction_inverted|unit_unclear|implausible_yield_per_area|outside_plausible_range|outlier_vs_trial_median|plot_failed|mean_of_replicates|plot_area_assumed|unit_assumed))*$"
+      "pattern": "^(derived|direction_inverted|unit_unclear|implausible_yield_per_area|outside_plausible_range|outlier_vs_trial_median|plot_failed|mean_of_replicates|plot_area_assumed|unit_assumed|submissions_differ|very_low_yield)(;(derived|direction_inverted|unit_unclear|implausible_yield_per_area|outside_plausible_range|outlier_vs_trial_median|plot_failed|mean_of_replicates|plot_area_assumed|unit_assumed|submissions_differ|very_low_yield))*$"
     },
     "metadata": {
       "type": "object",
@@ -816,6 +816,13 @@
         "original_name": {
           "$ref": "#/$defs/nullable_string",
           "description": "Name of the variable before the standard names were applied; several names separated by '; ' when they were merged; null for the structural columns"
+        },
+        "observer": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Who made the observation, where it is known. Farmer-managed on-farm trials: farmer for rankings, technician for measured yield (plot weights and the yields derived from them), or the person named for the trial, for example a lead farmer working as technician. Absent on other variables."
         }
       }
     },
