@@ -96,6 +96,34 @@ women = sites$site_id[sites$trial_id %in% ids & sites$farmer_gender %in% "woman"
 R = plots[plots$value_type == "rank" & plots$site_id %in% women, ]
 ```
 
+## Load and model the rankings in Python
+
+Where R cannot run, use the Python ports of maniva, [pygosset](https://github.com/AgrDataSci/pygosset) and [pyPlackettLuce](https://github.com/AgrDataSci/pyPlackettLuce). They mirror gosset and PlackettLuce, so the R code above translates line by line. Install them with `pip install "pygosset[plot] @ git+https://github.com/AgrDataSci/pygosset" pyarrow` and say in the answer that the result comes from the Python ports, with their versions.
+
+```python
+import json, urllib.request
+import pandas as pd
+from pygosset import rank_tricot2
+from pyplackettluce import PlackettLuce, coef
+
+base = "https://raw.githubusercontent.com/AgrDataSci/tricot-data/main/"
+idx = pd.read_csv(base + "datasets.csv")
+path = idx.loc[idx["trial_id"] == "88f82a3f073e", "path"].iloc[0]
+dat = json.load(urllib.request.urlopen(base + path))
+
+R = pd.DataFrame(dat["plot_data"])
+R = R[R["value_type"] == "rank"].copy()
+R["traitmoment"] = R["collection_moment"] + " - " + R["trait"] + " - " + R["trait_original"].astype(str)
+
+R = {k: rank_tricot2(x, items="genotype_name", input="value", id="site_id")
+     for k, x in R.groupby("traitmoment")}
+mod = {k: PlackettLuce(r) for k, r in R.items()}
+
+# pooled trials, from the parquet tables
+plots = pd.read_parquet("https://github.com/AgrDataSci/tricot-data/releases/download/dev/plots.parquet")
+sites = pd.read_parquet("https://github.com/AgrDataSci/tricot-data/releases/download/dev/sites.parquet")
+```
+
 For linking trials with climate, soil or other environmental data, and for the team's analytical approaches, follow [tricot-analysis-workflows](https://github.com/AgrDataSci/tricot-analysis-workflows).
 
 ## Caveats to state
