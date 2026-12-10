@@ -4,6 +4,7 @@
 
 To be released with the next batch of trials.
 
+- The six Seeds for Needs durum wheat trials of Ethiopia of 2013 to 2015 name the paper that analyses them, de Sousa et al. (2021) in Communications Biology, https://doi.org/10.1038/s42003-021-02463-w. The README, `SKILL.md` and the data paper now say that these trials rank four entries per farm, 1 to 4, and that five farms with three ranks are published as recorded.
 - The Rwanda cassava and potato trials join the release. They are the cassava trial of season 2021A of IITA and RAB (CASS21A, 160 farms, with the RHoMIS household covariates), the cassava ugali consumer test CassCons22 of RAB (118 consumers), the RAB potato trials of seasons 2021A and 2021B (150 farms each) and the RAB potato consumer test of 2021 (110 consumers). RAB is new among the data producers of the release. The One Acre Fund potato trial of the 2027A season stays out while its season runs.
 - Jean Claude Nshimiyimana of RAB is credited as project member on the cassava trials of 2021A and 2021B, CassCons22 and the three RAB potato trials, and is listed with RAB in the paper. CassCons22 also credits Rhys Manners and Hyacinthe Nyirahabimana, with Athanase Nduwumuremyi as principal investigator. Placide Rukundo is listed with CIP on the RAB potato trials. James Mugo (CIP) is credited as project member on the Nigeria potato trial led by Kalpana Sharma.
 - Elizabeth Arnaud is listed as data manager. Basazen Lakew leaves the author list of the paper, `CITATION.cff` and `.zenodo.json`.
