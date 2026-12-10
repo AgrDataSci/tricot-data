@@ -5,8 +5,8 @@ This guide is for the tricot data managers only. Users and their AI assistants s
 ## Publishing a batch
 
 1. Never edit the files in `data/` by hand. They are built in the private processing repository of the data managers, AgrDataSci/tricot-data-raw, from raw files and partner metadata that stay there.
-2. A batch is a copy. Take the trial files from `data/` of the processing repository, with the same folders and names, the matching rows of its `datasets.csv`, `metadata/tricot-trial.schema.json` and `metadata/data-dictionary.csv`. Nothing is renamed on the way.
-3. After the copy, check every file against `metadata/tricot-trial.schema.json` and confirm that `datasets.csv` lists exactly the files in `data/`. Fix the export in the processing repository, not the file, until every file passes.
+2. A batch is a copy. Take the trial files from `data/` of the processing repository, with the same folders and names, the matching rows of its `datasets.csv`, `metadata/tricot-trial.schema.json`, `metadata/data-dictionary.csv` and `metadata/embargoed-trials.csv`. Companion trials come from its `companion/` the same way, with the rows of `companion/datasets.csv`, `companion/links.csv` and `companion/genotype-links.csv` whose tricot trial and companion trial are both published, and `n_companions` in `datasets.csv` counted from those rows. Nothing is renamed on the way.
+3. After the copy, check every file against `metadata/tricot-trial.schema.json` and confirm that `datasets.csv` lists exactly the files in `data/` and `companion/datasets.csv` exactly the files in `companion/`. Fix the export in the processing repository, not the file, until every file passes.
 4. Never publish personal data. Coordinates are rounded to two decimals, and names, phone numbers and other identifiers stay out of `site_data`.
 5. Rebuild the maps in `docs/` from the published files, in the Equal Earth projection.
 

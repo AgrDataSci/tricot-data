@@ -13,79 +13,98 @@ bibliography: paper.bib
 csl: citation-style.csl
 ---
 
-*Working draft for submission to Scientific Data ([https://www.nature.com/sdata/](https://www.nature.com/sdata/)). Version of 25 November 2026. Items marked XX are placeholders to resolve before submission.*
+*Working draft for submission to Scientific Data ([https://www.nature.com/sdata/](https://www.nature.com/sdata/)). Version of 10 December 2026. Items marked XX are placeholders to resolve before submission.*
 
-Kauê de Sousa^1,2^, Marie-Angélique Laporte^1^, Legesse Abate^3^, Rekiya O. Abdulmalik^4^, Erna Abidin^5^, Enoch G. Achigan-Dako^7^, Joseph Adjebeng-Danquah^9^, Joseph Adonia^8^, Jonathan Agawini^9^, Afolabi Agbona^6^, Lys Amavi Aglinglo^10^, Amilcar Aguilar^11^, Hauwa Oziohu Ahmed^12^, Daniel Akansake^14^, Chinedozi Amaefula^17,36^, Robert Santiago Andrade Lopez^13^, Stephen Angudubo^1^, Elizabeth Arnaud^1^, Ophelia Asirifi^9^, Teshale M. Assefa^13^, Elly Ouma Atieno^14^, Mary Atieno^13^, Patrick Attamah^9^, Mathieu Ayenan^10^, Adventina Babu^8^, Mirna Barrios^11^, Benoît Joseph Batieno^15^, Irene Bayiyana^30^, Abolore Bello^6^, Chiedozie Egesi^36^, Mohammed Hassena Beko^3^, Papias Binagwa^8^, Gareth Borman^3^, Ousmane Boukar^6^, Chaloun Bounithiphonh^16^, David Brown^17^, Antony Bujiku^8^, Jill E. Cairns^18^, Edward Carey^5^, Sergio Antonio Castro-Pacheco^46,54^, Bounthavy Chaleunsouk^16^, Rachel Chase^1^, Néstor Chaves^19^, Charlotte Chemarin^46^, Allan Coto^20^, Harouna Coulibaly^21^, Gervancio Covele^14^, Almendra Cremaschi^1^, Hang Thi Dao^13^, Roma Rani Das^18^, Happy Daudi^18^, Maryam Dawud^22^, Bert de Boeck^14^, Matteo Dell'Acqua^23^, Eric K. Dery^14^, Hugues de Verdal^46^, Danfing dit Youssouf Diarra^21^, Aminata Dolo^21^, Hugo Dorado-Betancourt^3^, Adam Drucker^1^, Gospel Oghosa Edughaen^6^, James Ellison^24^, Williams Esuma^30^, Carlo Fadda^1^, Bakolinirina Laurencia Felaniaina^46^, Sean Fenstemaker^13^, Berhanu Fenta^25^, Abel Moges Firew^25^, Harish Gandhi^18^, Sanusi Gaya Mohammed^26^, Yosef Gebrehawaryat Kidane^1^, Marvin Gomez Cerna^27^, Cécile Grenier^46^, Valentin Guignon^1^, Arnab Gupta^3^, Juan Carlos Hernández^28^, Robert J. Hijmans^29^, Aristide Carlos Houdegbe^7^, Paula Iragaba^30^, Riina Jalonen^1^, Jean-Luc Jannink^17^, Joseph Simuda Joachim^8^, Marit Jørgensen^31^, Edith Kadege^8^, Sylvia Kalemera^13^, Michael Kanaabi^30,52^, Geon Kang^23^, George M. Kanyenji^18^, Rael Karimi^32^, George Mbyazita Karwani^8^, Fadhili Salum Kasubiri^13^, Emmanuel Katamba^8^, Robert Sezi Kawuki^30,33^, Souksamlane Khamphoumee^16^, Girum Kifle^25^, Michael Kilango^8^, Aishi Kileo^8^, Joseph Kimisha^8^, Afewerki Y. Kiros^34^, Rachael Kisilu^32^, Peter Kulakow^6^, Heneriko Kulembeka^8^, Basazen Lakew^35^, Emmanuel V. Laswai^8^, Eric C. Legba^10^, Hannele Lindqvist-Kreuze^14^, Lewis Machida^1^, Joachim Madeni^8^, Brandon Madriz^20^, Gonzaga Madroba^14,51^, Tessy Ugo Madu^36^, Reinfrid Maganga^8^, Godwill Makunde^14^, Alex Malaala^37^, Dickson Malulu^8^, Rhys Manners^6^, Marilyn Manrow-Villalobos^20^, Prem Mathur^1^, Zamira Matumbo^8^, Julius Mbiu^8^, Pablo Mejía^38^, Thiago Mendes^14^, Dejene K. Mengistu^1^, Leida Mercado^11^, Sarika Mittra^1^, Anna Mlaki^10^, Jemal Nurhisen Mohammed^34^, Hesam Mousavi^2^, Mukani Moyo^14^, Kiddo Julius Mtunda^8^, James Mugo^14^, Nicholas Muhumuza^30^, Clare M Mukankusi^13^, Kalkidan Ayele Mulatu^13^, Anna Müller^1^, Martin Munga^18^, Jamlick Mwathi^39^, Mabel Nabateregga^2^, Ganga Rao V. P. R. Nadigatla^18^, Mariam Nakitto^14^, Sam Namanda^14^, Ann Ritah Nanyonjo^30^, Sognigbé N'Danikou^10^, Michael Ndegwa^18^, Athanase Nduwumuremyi^40^, Magne Neby^2^, Jonathan Craig Newby^13^, An Notenbaert^13^, Jean Claude Nshimiyimana^14^, Ephraim Nuwamanya^52^, Shadrack Otieno Nyawade^14^, Hyacinthe Nyirahabimana^3^, Christopher Ochieng Ojiewo^18^, Olamide Olaosebikan^6^, Patrick Obia Ongom^6^, Samuel Onwuka^36^, Laura Orozco^24^, Florence Osaru^37^, Paul Osia^37^, Richard Oteng-Frimpong^9^, Colette Ouidyam Ouedraogo^10^, Evans Ochieng Ouma^50^, Alfred Ozimati^30,52^, Ambica Paliwal^41^, Mainor Pavón^38^, Mario Enrico Pè^23^, Ammaly Phengvilaysouk^16^, Joshua Philp^13^, Peter Quandahor^9^, Ismail Rabbi^6^, Jai C. Rana^1^, Abhishek Rathore^18^, Juan Carlos Rosas^42^, Jean Claude Rubyogo^13^, Placide Rukundo^14^, Abdou Mouizz B. Salaou^7^, Mirjam Schaap^3^, Abdul Shango^10^, Kalpana Sharma^14^, Neeraj Sharma^14^, Nestory Shida^8^, Milindi Sibomana^24^, Amadou Sidibe^21^, Mouritala Sikirou^6^, S.S. Singh^43^, Lubasi Sinyinda^44^, Silvère Fernand Sohindji^7^, Ishwar S. Solanki^45^, Svein Øivind Solberg^2^, Reuben Ssali^14^, Jonathan Steinke^1^, Jose Gabriel Suchini^11^, Luis Alejandro Taborda Andrade^13^, Dèdéou Apocalypse Tchokponhoue^7^, Béla Teeken^6^, Theophilus Kwabla Tengey^9^, Lucile Toniutti^46^, Coline Tourreille^46,49^, Hale Ann Tufan^17^, Elysé Tuyishime^24^, Jacob Ulzen^53^, Muhammad Lawan Umar^12^, Bertrand Muller^46,54^, Tendro Fenitra Rabarison^46^, Joël Rakotomalala^54,55^, Andry Rasamimanana^56^, Joost van Heerwaarden^3^, Thierry Van Kin Tran^46^, Maarten van Zonneveld^14^, Harinder Vishwakarma^1^, Kirsten vom Brocke^46^, Simone Vongkhamho^16^, Rachel C. Voss^18^, Enoch Wembabazi^30^, Benard Yada^37^, Rashmi Yadav^47^, Stephen Yeboah^48^, Mary Yeye^12^, Brayden Youngberg^1^, Verónica Zelaya^27^, Jacob van Etten^1^
+Kauê de Sousa^1,2^, Marie-Angélique Laporte^1^, Legesse Abate^3^, Rekiya O. Abdulmalik^4^, Erna Abidin^5^, Enoch G. Achigan-Dako^6^, Adeyinka Adewumi^7^, Joseph Adjebeng-Danquah^8^, Joseph Adonia^9^, Jonathan Agawini^8^, Afolabi Agbona^7^, Lys Amavi Aglinglo^10^, Philip Agrengsore^8^, Amilcar Aguilar^11^, Hauwa Oziohu Ahmed^12^, Daniel Akansake^13^, Temesgen Alene^1^, Chinedozi Amaefula^14,15^, Mercy Ambani^16^, Digna Andrade^17^, Robert Santiago Andrade Lopez^18^, Stephen Angudubo^1^, Luis Arevalo^17^, Elizabeth Arnaud^1^, Ophelia Asirifi^8^, Teshale M. Assefa^18^, Peter Anabire Asungre^8^, Sharifatou Atchade^19^, Elly Ouma Atieno^13^, Mary Atieno^18^, Patrick Attamah^8^, Mathieu Ayenan^10^, Adventina Babu^9^, Modom Banla^20^, Mirna Barrios^11^, Benoît Joseph Batieno^21^, Irene Bayiyana^22^, Abolore Bello^7^, Rahul Bhardwaj^23^, Rakesh Bhardwaj^24^, Papias Binagwa^9^, Gareth Borman^3^, Ousmane Boukar^7^, Chaloun Bounithiphonh^25^, David Brown^14^, Antony Bujiku^9^, Jill E. Cairns^26^, Edward Carey^5^, Sergio Antonio Castro-Pacheco^27,28^, Grace K Catucuamba-Tuquerrez^17^, Bounthavy Chaleunsouk^25^, Angela Chanataxi^17^, Rachel Chase^1^, Néstor Chaves^29^, Charlotte Chemarin^27^, Stephen Mushimwa Chileshe^30^, Justus Mtendere Martin Chintu^31^, Allan Coto^32^, Harouna Coulibaly^33^, Gervancio Covele^13^, Almendra Cremaschi^1^, Sarah Dalle^34^, Hang Thi Dao^18^, Roma Rani Das^26^, Happy Daudi^26^, Maryam Dawud^35^, Bert de Boeck^13^, Hugues de Verdal^27^, Matteo Dell'Acqua^36^, Zinabu Akele Derbew^37^, Eric K. Dery^13^, Danfing dit Youssouf Diarra^33^, Sooganna Dinni^38^, Aminata Dolo^33^, Hugo Dorado-Betancourt^3^, Adam Drucker^1^, Gospel Oghosa Edughaen^7^, Chiedozie Egesi^15^, James Ellison^39^, Williams Esuma^22^, Carlo Fadda^1^, Bakolinirina Laurencia Felaniaina^27^, Sean Fenstemaker^18^, Berhanu Fenta^40^, Abel Moges Firew^40^, Daniel Fonceka^27^, Harish Gandhi^26^, Sanusi Gaya Mohammed^41^, Yosef Gebrehawaryat Kidane^1^, Marvin Gomez Cerna^42^, Cécile Grenier^27^, Morelia Salome Guamán-Zambrano^43^, Valentin Guignon^1^, Arnab Gupta^3^, Mohammed Hassena Beko^3^, Juan Carlos Hernández^44^, Robert J. Hijmans^45^, Aristide Carlos Houdegbe^6^, Juan Pablo Iñamagua-Uyaguari^43^, Paula Iragaba^22^, Riina Jalonen^1^, Jean-Luc Jannink^14^, Joseph Simuda Joachim^9^, Rajashree Joshi^46^, Marit Jørgensen^47^, Edith Kadege^9^, Sandip Kakade^46^, Sylvia Kalemera^18^, Florence Kamwana^31^, Michael Kanaabi^22,48^, Geon Kang^36^, George M. Kanyenji^26^, Rael Karimi^49^, George Mbyazita Karwani^9^, Fadhili Salum Kasubiri^18^, Emmanuel Katamba^9^, Robert Sezi Kawuki^22,50^, Souksamlane Khamphoumee^25^, Girum Kifle^40^, Michael Kilango^9^, Aishi Kileo^9^, Joseph Kimisha^9^, Afewerki Y. Kiros^51^, Rachael Kisilu^49^, Kouame Germain Cyrille Koffi^52^, Peter Kulakow^7^, Heneriko Kulembeka^9^, Basazen Lakew^53^, Emmanuel V. Laswai^9^, Muhammad Lawan Umar^12^, Eric C. Legba^10^, Hannele Lindqvist-Kreuze^13^, Lewis Machida^1^, Joachim Madeni^9^, Brandon Madriz^32^, Gonzaga Madroba^13,54^, Tessy Ugo Madu^15^, Reinfrid Maganga^9^, Godwill Makunde^13^, Kachalla Kyari Mala^35^, Alex Malaala^55^, Dickson Malulu^9^, Amare Nega Mamo^40^, Rhys Manners^7^, Marilyn Manrow-Villalobos^32^, Prem Mathur^1^, Zamira Matumbo^9^, Emmanuel Mbeyagala^56^, Julius Mbiu^9^, Pablo Mejía^57^, Thiago Mendes^13^, Dejene K. Mengistu^1^, Leida Mercado^11^, Pierre-André Miafuntila^58^, Sarika Mittra^1^, Anna Mlaki^10^, Jemal Nurhisen Mohammed^51^, Hesam Mousavi^2^, Mukani Moyo^13^, Andrew Mtonga^31^, Kiddo Julius Mtunda^9^, Immaculate Mugisa^55^, James Mugo^13^, Nicholas Muhumuza^22^, Clare M Mukankusi^18^, Kalkidan Ayele Mulatu^18^, Anna Müller^1^, Bertrand Muller^27,28^, Martin Munga^26^, Dean Muungani^7^, Shukran Mwamwala^59^, Asimbuyu Mwangala^30^, Jamlick Mwathi^60^, Emmanuel Mwenda^9^, Sognigbé N'Danikou^10^, Mabel Nabateregga^2^, Ganga Rao V. P. R. Nadigatla^26^, Mariam Nakitto^13^, Sam Namanda^13^, Ann Ritah Nanyonjo^22^, Michael Ndegwa^26^, Victoria Ndeke^30^, Athanase Nduwumuremyi^61^, Magne Neby^2^, Jonathan Craig Newby^18^, Bogale Nigir^1^, Josephine Nishimwe^39^, An Notenbaert^18^, Jean Claude Nshimiyimana^13^, McDonald Nundwe^7^, Ephraim Nuwamanya^48^, Shadrack Otieno Nyawade^13^, Hyacinthe Nyirahabimana^3^, Esnart Nyirenda-Yohane^31^, Chrispus Oduori^49^, Christopher Ochieng Ojiewo^26^, Olamide Olaosebikan^7^, Patrick Obia Ongom^7^, Samuel Onwuka^15^, Kenneth Opare-Obuobi^8^, Laura Orozco^39^, Florence Osaru^55^, Paul Osia^55^, Richard Oteng-Frimpong^8^, Colette Ouidyam Ouedraogo^10^, Lacine Ouedraogo^21^, Evans Ochieng Ouma^62^, Alfred Ozimati^22,48^, Ambica Paliwal^63^, Sanjay Patil^46^, Mainor Pavón^57^, Mario Enrico Pè^36^, Ammaly Phengvilaysouk^25^, Joshua Philp^18^, Leandre Poda^21^, Peter Quandahor^8^, Tendro Fenitra Rabarison^27^, Ismail Rabbi^7^, Joël Rakotomalala^28,64^, Jai C. Rana^1^, Andry Rasamimanana^65^, Abhishek Rathore^26^, Amritbir Riar^66^, Juan Carlos Rosas^67^, Armel Rouamba^21^, Jean Claude Rubyogo^18^, Placide Rukundo^13^, Abdou Mouizz B. Salaou^6^, Mirjam Schaap^3^, Joseph Pascal Sene^68^, Abdul Shango^10^, Deepak Sharma^69^, Kalpana Sharma^13^, Neeraj Sharma^13^, Nestory Shida^9^, Milindi Sibomana^39^, Amadou Sidibe^33^, Mouritala Sikirou^7^, Lal Singh^70^, S.S. Singh^71^, Satyapal Singh^69^, Willard Sinkala^26^, Lubasi Sinyinda^30^, Silvère Fernand Sohindji^6^, Ishwar S. Solanki^72^, Svein Øivind Solberg^2^, Reuben Ssali^13^, Wilber Ssekandi^55^, Jonathan Steinke^1^, Jose Gabriel Suchini^11^, Luis Alejandro Taborda Andrade^18^, César Tapia^73^, Dèdéou Apocalypse Tchokponhoue^6^, Béla Teeken^7^, Maria Eugenia Tenemaza-Chimbo^43^, Theophilus Kwabla Tengey^8^, Doris A Tixe^73^, Lucile Toniutti^27^, Coline Tourreille^27,34^, Sy Appolinaire Traore^21^, Hale Ann Tufan^14^, Elysé Tuyishime^39^, Jacob Ulzen^74^, Lucky Regis Usenga^39^, Viswadev V S^46^, José Luis Vaca Muñoz^73^, Joost van Heerwaarden^3^, Thierry Van Kin Tran^27^, Maarten van Zonneveld^13^, Harinder Vishwakarma^1^, Kirsten vom Brocke^27^, Simone Vongkhamho^25^, Rachel C. Voss^26^, Enoch Wembabazi^22^, Ola T Westengen^34^, Abdoul-Madjidou Yacoubou^19^, Benard Yada^55^, Rashmi Yadav^24^, Muhammad Ahmad Yahaya^12^, Stephen Yeboah^75^, Mary Yeye^12^, Brayden Youngberg^1^, Verónica Zelaya^42^, Jacob van Etten^1^
 
 ^1^ Bioversity International, Rome, Italy\
 ^2^ University of Inland Norway, Elverum, Norway\
 ^3^ Wageningen University & Research, Wageningen, The Netherlands\
 ^4^ Ahmadu Bello University, Zaria, Nigeria\
 ^5^ Reputed Agriculture 4 Development Stichting and Foundation, Kumasi, Ghana\
-^6^ International Institute of Tropical Agriculture, Ibadan, Nigeria\
-^7^ University of Abomey-Calavi, Abomey-Calavi, République du Benin\
-^8^ Tanzania Agricultural Research Institute, Dodoma, Tanzania\
-^9^ Savanna Agricultural Research Institute, Tamale, Ghana\
+^6^ University of Abomey-Calavi, Abomey-Calavi, République du Benin\
+^7^ International Institute of Tropical Agriculture, Ibadan, Nigeria\
+^8^ Savanna Agricultural Research Institute, Tamale, Ghana\
+^9^ Tanzania Agricultural Research Institute, Dodoma, Tanzania\
 ^10^ World Vegetable Center, Tainan, Taiwan\
 ^11^ Centro Agronómico Tropical de Investigación y Enseñanza, Turrialba, Costa Rica\
 ^12^ Institute for Agricultural Research, Kaduna, Nigeria\
-^13^ International Center for Tropical Agriculture, Cali, Colombia\
-^14^ International Potato Center, Lima, Peru\
-^15^ Institut de l'Environnement et de Recherches Agricoles, Ouagadougou, Burkina Faso\
-^16^ National Agriculture and Forestry Research Institute, Vientiane, Laos\
-^17^ Cornell University, Ithaca, USA\
-^18^ International Maize and Wheat Improvement Center, Texcoco, México\
-^19^ Universidad de Costa Rica, San José, Costa Rica\
-^20^ MrBot Software Solutions, Cartago, Costa Rica\
-^21^ Institut d’Economie Rurale, Bamako, République du Mali\
-^22^ Lake Chad Research Institute, Borno, Nigeria\
-^23^ Scuola Superiore Sant'Anna, Pisa, Italy\
-^24^ One Acre Fund, Kakamega, Kenya\
-^25^ Ethiopian Institute of Agricultural Research, Addis Ababa, Ethiopia\
-^26^ Bayero University, Kano, Nigeria\
-^27^ Fundación para la Investigación Participativa con Agricultores de Honduras, La Ceiba, Honduras\
-^28^ Instituto Nacional de Innovación y Transferencia en Tecnología Agropecuaria, San José, Costa Rica\
-^29^ University of California, Davis, USA\
-^30^ National Crop Resources Research Institute, Namulonge, Uganda\
-^31^ Norwegian Institute of Bioeconomy Research, Ås, Norway\
-^32^ Kenya Agricultural and Livestock Research Organization, Nairobi, Kenya\
-^33^ World Coffee Research, Portland, USA\
-^34^ Mekelle University, Mekelle, Ethiopia\
-^35^ Ethiopian Biodiversity Institute, Addis Ababa, Ethiopia\
-^36^ National Root Crops Research Institute, Umudike, Nigeria\
-^37^ National Agricultural Research Organisation, Entebbe, Uganda\
-^38^ Programa de Reconstrucción Rural, Santa Bárbara, Honduras\
-^39^ Bayer Crop Science, Nairobi, Kenya\
-^40^ Rwanda Agriculture and Animal Resources Development Board, Huye, Rwanda\
-^41^ International Livestock Research Institute, Nairobi, Kenya\
-^42^ Zamorano Pan-American Agricultural School, Francisco Morazán, Honduras\
-^43^ ICAR-Indian Institute of Wheat and Barley Research, Karnal, India\
-^44^ Zambia Agriculture Research Institute, Chilanga, Zambia\
-^45^ ICAR-Indian Agricultural Research Institute, New Delhi, India\
-^46^ Centre de coopération internationale en recherche agronomique pour le développement, Montpellier, France\
-^47^ ICAR-National Bureau of Plant Genetic Resources, New Delhi, India\
-^48^ CSIR-Crops Research Institute, Kumasi, Ghana\
-^49^ Norwegian University of Life Sciences, Ås, Norway\
-^50^ Maseno University, Maseno, Kenya\
-^51^ Instituto de Investigação Agrária de Moçambique, Maputo, Mozambique\
-^52^ Makerere University, Kampala, Uganda\
-^53^ University of Ghana, Accra, Ghana\
-^54^ Centre National de la Recherche Appliquée au Développement Rural, Antananarivo, Madagascar\
-^55^ Université de Vakinankaratra, Antsirabe, Madagascar\
-^56^ Conseil, Expérimentation et Formation en Fruits et Légumes, Antsirabe, Madagascar\
+^13^ International Potato Center, Lima, Peru\
+^14^ Cornell University, Ithaca, USA\
+^15^ National Root Crops Research Institute, Umudike, Nigeria\
+^16^ Seed Savers Network Kenya, Gilgil, Kenya\
+^17^ Inter-American Institute for Cooperation on Agriculture, San José, Costa Rica\
+^18^ International Center for Tropical Agriculture, Cali, Colombia\
+^19^ University of Parakou, Parakou, République du Benin\
+^20^ Institut Togolais de Recherche Agronomique, Lomé, Togo\
+^21^ Institut de l'Environnement et de Recherches Agricoles, Ouagadougou, Burkina Faso\
+^22^ National Crop Resources Research Institute, Namulonge, Uganda\
+^23^ Agriculture University Jodhpur, Jodhpur, India\
+^24^ ICAR-National Bureau of Plant Genetic Resources, New Delhi, India\
+^25^ National Agriculture and Forestry Research Institute, Vientiane, Laos\
+^26^ International Maize and Wheat Improvement Center, Texcoco, México\
+^27^ Centre de coopération internationale en recherche agronomique pour le développement, Montpellier, France\
+^28^ Centre National de la Recherche Appliquée au Développement Rural, Antananarivo, Madagascar\
+^29^ Universidad de Costa Rica, San José, Costa Rica\
+^30^ Zambia Agriculture Research Institute, Chilanga, Zambia\
+^31^ Department of Agricultural Research Services, Lilongwe, Malawi\
+^32^ MrBot Software Solutions, Cartago, Costa Rica\
+^33^ Institut d’Economie Rurale, Bamako, République du Mali\
+^34^ Norwegian University of Life Sciences, Ås, Norway\
+^35^ Lake Chad Research Institute, Borno, Nigeria\
+^36^ Scuola Superiore Sant'Anna, Pisa, Italy\
+^37^ Afar Pastoral and Agro-Pastoral Research Institute, Semera, Ethiopia\
+^38^ ICAR-Indian Institute of Millets Research, Hyderabad, India\
+^39^ One Acre Fund, Kakamega, Kenya\
+^40^ Ethiopian Institute of Agricultural Research, Addis Ababa, Ethiopia\
+^41^ Bayero University, Kano, Nigeria\
+^42^ Fundación para la Investigación Participativa con Agricultores de Honduras, La Ceiba, Honduras\
+^43^ Universidad de Cuenca, Cuenca, Ecuador\
+^44^ Instituto Nacional de Innovación y Transferencia en Tecnología Agropecuaria, San José, Costa Rica\
+^45^ University of California, Davis, USA\
+^46^ BAIF Development Research Foundation, Pune, India\
+^47^ Norwegian Institute of Bioeconomy Research, Ås, Norway\
+^48^ Makerere University, Kampala, Uganda\
+^49^ Kenya Agricultural and Livestock Research Organization, Nairobi, Kenya\
+^50^ World Coffee Research, Portland, USA\
+^51^ Mekelle University, Mekelle, Ethiopia\
+^52^ Centre National de Recherche Agronomique, Abidjan, Côte d'Ivoire\
+^53^ Ethiopian Biodiversity Institute, Addis Ababa, Ethiopia\
+^54^ Instituto de Investigação Agrária de Moçambique, Maputo, Mozambique\
+^55^ National Agricultural Research Organisation, Entebbe, Uganda\
+^56^ National Semi-Arid Resources Research Institute, Serere, Uganda\
+^57^ Programa de Reconstrucción Rural, Santa Bárbara, Honduras\
+^58^ Programme National Manioc, Kinshasa, Democratic Republic of the Congo\
+^59^ Nelson Mandela African Institution of Science and Technology, Arusha, Tanzania\
+^60^ Bayer Crop Science, Nairobi, Kenya\
+^61^ Rwanda Agriculture and Animal Resources Development Board, Huye, Rwanda\
+^62^ Maseno University, Maseno, Kenya\
+^63^ International Livestock Research Institute, Nairobi, Kenya\
+^64^ Université de Vakinankaratra, Antsirabe, Madagascar\
+^65^ Conseil, Expérimentation et Formation en Fruits et Légumes, Antsirabe, Madagascar\
+^66^ Research Institute of Organic Agriculture, Frick, Switzerland\
+^67^ Zamorano Pan-American Agricultural School, Francisco Morazán, Honduras\
+^68^ Institut Sénégalais de Recherches Agricoles, Dakar, Senegal\
+^69^ Indira Gandhi Krishi Vishwavidyalaya, Raipur, India\
+^70^ Himalayan Research Group, Shimla, India\
+^71^ ICAR-Indian Institute of Wheat and Barley Research, Karnal, India\
+^72^ ICAR-Indian Agricultural Research Institute, New Delhi, India\
+^73^ Instituto Nacional de Investigaciones Agropecuarias, Quito, Ecuador\
+^74^ University of Ghana, Accra, Ghana\
+^75^ CSIR-Crops Research Institute, Kumasi, Ghana\
 ^XX^ Affiliations of the further authors
 
 # Abstract
 
-We present the largest open dataset of decentralised on-farm agricultural experiments, produced with the tricot approach (triadic comparisons of technology options) by 28 research organisations across 23 countries in Africa, Asia and Latin America. The release holds 597 trial files covering 44 crops, 94,250 farmer-managed sites and 3.35 million plot-level observations, of which 2.47 million are rankings and 0.53 million are measurements, collected between 2012 and 2026. Each trial is published as one self-describing JSON file that carries its design, its sites with rounded coordinates, its observations, its genotypes and its full provenance, with producer, contributors and funder identified through persistent identifiers. Trait names are harmonised across trials and mapped to the Crop Ontology where terms exist. Researcher-managed companion data from the same genotypes, 47 on-station and mother trials, are linked to the tricot trials they complement, and a researcher-managed multi-environment trial of upland rice in Madagascar adds plot yields and the pedigree of every variety. The data are released under CC0 1.0 on GitHub and archived on Zenodo under a permanent concept DOI. The dataset supports research on farmer preferences, genotype by environment interaction, climate adaptation, variety release and seed systems, and it is built so that people and AI agents fetch, filter and reuse it without accounts or tooling.
+We present the largest open dataset of decentralised on-farm agricultural experiments, produced with the tricot approach (triadic comparisons of technology options) by 42 research organisations across 29 countries in Africa, Asia, Latin America and the Caribbean. The release holds 762 trial files covering 59 crops, 121,215 farmer-managed sites and 4.26 million plot-level observations, of which 3.33 million are rankings and 0.62 million are measurements, collected between 2012 and 2026. Each trial is published as one self-describing JSON file that carries its design, its sites with rounded coordinates, its observations, its genotypes and its full provenance, with producer, contributors and funder identified through persistent identifiers. Trait names are harmonised across trials and mapped to the Crop Ontology where terms exist. Researcher-managed companion data from the same genotypes, 47 on-station and mother trials, are linked to the tricot trials they complement, and a researcher-managed multi-environment trial of upland rice in Madagascar adds plot yields and the pedigree of every variety. The data are released under CC0 1.0 on GitHub and archived on Zenodo under a permanent concept DOI. The dataset supports research on farmer preferences, genotype by environment interaction, climate adaptation, variety release and seed systems, and it is built so that people and AI agents fetch, filter and reuse it without accounts or tooling.
 
 **Keywords.** citizen science, on-farm testing, tricot approach, participatory variety evaluation, open data, FAIR data, crop improvement, seed systems
 
 # Background and summary
 
-For fifteen years the tricot approach has grown through partnership. National research institutes, CGIAR centres, NGOs, seed companies and universities in 22 countries ran on-farm trials with a shared method and the ClimMob platform ([https://climmob.net/](https://climmob.net/)), and farmers ranked 44 crops on more than 100,000 farms. Each trial served its partner's decision on variety release, seed system development or breeding priorities [@vanEtten2019; @Brown2022; @Nanyonjo2024; @Daudi2026]. This release brings those trials together as one open resource for the breeding and seed system community and beyond.
+For fifteen years the tricot approach has grown through partnership. National research institutes, CGIAR centres, NGOs, seed companies and universities in 28 countries ran on-farm trials with a shared method and the ClimMob platform ([https://climmob.net/](https://climmob.net/)), and farmers ranked 59 crops on more than 120,000 farms. Each trial served its partner's decision on variety release, seed system development or breeding priorities [@vanEtten2019; @Brown2022; @Nanyonjo2024; @Daudi2026]. This release brings those trials together as one open resource for the breeding and seed system community and beyond.
 
-The dataset is reusable at this scale because every trial is published as one self-describing file in a common schema, with the credit of the organisation that produced it. That design is what let 45 organisations, 28 of them data producers, release 549 farmer-managed trials and 94,250 sites under CC0, together with 47 researcher-managed companion trials on the same genotypes. Methods explains how trials collected in different formats and languages became one schema without losing provenance or exposing farmers. Data Records describes the files and their coverage. Usage Notes explains how people and AI agents fetch the data and how credit flows back to the producers.
+The dataset is reusable at this scale because every trial is published as one self-describing file in a common schema, with the credit of the organisation that produced it. That design is what let 56 organisations, 42 of them data producers, release 714 farmer-managed trials and 121,215 sites under CC0, together with 47 researcher-managed companion trials on the same genotypes. Methods explains how trials collected in different formats and languages became one schema without losing provenance or exposing farmers. Data Records describes the files and their coverage. Usage Notes explains how people and AI agents fetch the data and how credit flows back to the producers.
 
 ```{r map, echo = FALSE, out.width = "100%", fig.cap = "Trial sites in the dataset, by crop group. Sites of the same trial within 10 km of each other are shown as one point at the centre of their cluster. Equal Earth projection, EPSG:8857. Administrative boundaries from Natural Earth. The authors remain neutral with regard to jurisdictional claims in maps."}
 knitr::include_graphics("trial-locations-global.png")
@@ -93,9 +112,9 @@ knitr::include_graphics("trial-locations-global.png")
 
 The data come from the tricot approach, proposed in 2011 for large-scale, decentralised citizen science in agriculture [@vanEtten2011; @vanEtten2016]. Options from a larger pool are allocated to participants in connected incomplete blocks of three. A farmer receives three coded seed lots, grows them side by side under local management and reports which performed best and worst for each trait. Because the triads overlap, the partial rankings of many farmers form one comparison network, and the relative performance of every option is estimated with Plackett-Luce models although nobody evaluates the full set [@vanEtten2019; @Turner2020; @deSousa2024]. Tricot trials have shown that these distributed observations support inference across environments [@vanEtten2019], predict across-season performance better than station-trained genomic models [@deSousa2021], extend to consumer tests and product concepts [@Moyo2021; @Donovan2025], and aggregate into reliable estimates although each farmer's ranking is imperfect [@Steinke2017; @vandeGevel2020]. Each trial was designed, run and owned by the organisation that needed the answer, under its own project and funder, on successive versions of ClimMob or in partner files [@Quiros2024; @deSousa2024]. Bringing them together meant harmonising the formats, languages and conventions each partner chose for its own question, which is the work this release documents.
 
-Three features follow from the design and set the dataset apart from the trial data breeding programmes usually release. It was built from the bottom up, so the trust of the producers is written into the files. Each trial carries its producer with a ROR identifier, its principal investigator, its contributors and its funder, and credit travels with the data wherever they go. It is wide rather than deep. One trial of 150 farms says little on its own, while several hundred trials on 44 crops across 23 countries let an analyst ask which varieties perform where, how preferences differ between women and men, how performance responds to climate and whether on-farm and on-station results agree. And it is FAIR in full [@Wilkinson2016] for people and for AI agents alike. One index lists every trial with the path to fetch it, one JSON file per trial describes itself completely, and nothing requires an account, a token or a database client.
+Three features follow from the design and set the dataset apart from the trial data breeding programmes usually release. It was built from the bottom up, so the trust of the producers is written into the files. Each trial carries its producer with a ROR identifier, its principal investigator, its contributors and its funder, and credit travels with the data wherever they go. It is wide rather than deep. One trial of 150 farms says little on its own, while several hundred trials on 59 crops across 29 countries let an analyst ask which varieties perform where, how preferences differ between women and men, how performance responds to climate and whether on-farm and on-station results agree. And it is FAIR in full [@Wilkinson2016] for people and for AI agents alike. One index lists every trial with the path to fetch it, one JSON file per trial describes itself completely, and nothing requires an account, a token or a database client.
 
-```{r cumulative, echo = FALSE, out.width = "100%", fig.cap = "Cumulative growth of the farmer-managed tricot trials by start year. The area gives the cumulative number of sites (participants) of all 549 trials, 94,250 in total [XX, confirm the 18 estimated years in `metadata/questions/`]."}
+```{r cumulative, echo = FALSE, out.width = "100%", fig.cap = "Cumulative growth of the farmer-managed tricot trials by start year. The area gives the cumulative number of sites (participants) of all 714 trials, 121,215 in total [XX, confirm the 18 estimated years in `metadata/questions/`]."}
 knitr::include_graphics("tricot-sites-cumulative.png")
 ```
 
@@ -105,22 +124,23 @@ This release is the production version of the dataset. A pilot release in 2025 t
 
 ## The tricot design
 
-The unit of the design is the set of three technology options evaluated by one participant. The options are most often crop varieties and breeding lines, and sometimes food products, agronomic practices or product concepts. The pool usually holds 8 to 12 comparable options and never fewer than two. In this release the median trial compares 10 genotypes and the largest 48. Each participant receives one incomplete block of three, which keeps the entry threshold low in land, time and training. Blocks are allocated at random by ClimMob in a sequentially balanced way, so that each option appears at roughly equal frequency and every village receives a balanced set even when distribution stops early [@vanEtten2016; @Quiros2024]. Packages are coded A, B and C and the identity of the options is revealed only after the data are collected, to prevent bias toward familiar names.
+The unit of the design is the set of three technology options evaluated by one participant. The options are most often crop varieties and breeding lines, and sometimes food products, agronomic practices or product concepts. The pool usually holds 8 to 12 comparable options and never fewer than two. In this release the median trial compares 10 genotypes and the largest 49. Each participant receives one incomplete block of three, which keeps the entry threshold low in land, time and training. Blocks are allocated at random by ClimMob in a sequentially balanced way, so that each option appears at roughly equal frequency and every village receives a balanced set even when distribution stops early [@vanEtten2016; @Quiros2024]. Packages are coded A, B and C and the identity of the options is revealed only after the data are collected, to prevent bias toward familiar names.
 
 Participants grow the three options at the same time in adjacent plots of equal size, under their own management, which maximises external validity. At defined crop stages they record on pictorial observation cards which option is best and which is worst for each trait, for instance germination, vigour, pest and disease resistance, drought tolerance, yield, taste and marketability, and for overall preference. Many trials also compare each option with the farmer's own local variety, and a growing share records measured traits such as plot yield or days to maturity. Field agents, usually extension officers, digitise the cards with the ODK Collect app and submit them to ClimMob, where the project owner keeps full rights over the data [@Quiros2024]. Ranks are stored as the position of each option within the site, 1 being best, and the middle rank is inferred from the best and worst answers. Rankings are analysed with Plackett-Luce models, which estimate for each option the probability of outranking the others [@Turner2020; @deSousa2025gosset], and with model-based recursive partitioning to find the climatic, geographic or socio-economic covariates that change the ranking [@vanEtten2019; @Zeileis2008].
 
 ## Sources of the data
 
-The release combines four kinds of sources (Table 1). ClimMob projects were exported with their project metadata, registration survey, data collection forms and package allocation, or recovered from curated spreadsheets prepared for earlier publications [@vanEtten2019; @Brown2022]. Partner files cover trials run with the tricot design outside ClimMob, among them the national on-farm trials of Integrated Seed Sector Development Ethiopia, the NextGen Cassava trials in Nigeria and Tanzania and the consumer and concept tests run with video-based ranking tools [@Donovan2025; @Olaosebikan2023]. Researcher-managed companion data come from breeding databases and spreadsheets of the same programmes, 13 on-station breeding trials of groundnut in Tanzania and 34 participatory varietal selection mother trials of bread wheat and rice in India, which evaluate the same genotypes under researcher control.
+The release combines four kinds of sources (Table 1). ClimMob projects were exported with their project metadata, registration survey, data collection forms and package allocation, or recovered from curated spreadsheets prepared for earlier publications [@vanEtten2019; @Brown2022]. Partner files cover trials run with the tricot design outside ClimMob, among them the national on-farm trials of Integrated Seed Sector Development Ethiopia, the NextGen Cassava trials in Nigeria and Tanzania, the ICAR-Bioversity workplan trials of 2024 and 2025 in India, collected with ODK and FormShare, and the consumer and concept tests run with video-based ranking tools [@Donovan2025; @Olaosebikan2023]. Researcher-managed companion data come from breeding databases and spreadsheets of the same programmes, 13 on-station breeding trials of groundnut in Tanzania and 34 participatory varietal selection mother trials of bread wheat and rice in India, which evaluate the same genotypes under researcher control.
 
 **Table 1. Sources of the trial files.**
 
 | Source platform | Trial files | Sites | Years |
 |---|---|---|---|
-| ClimMob projects (platform exports and curated spreadsheets) | 526 | 90,609 | 2012 to 2026 |
-| Partner spreadsheets, ODK forms and video-based ranking surveys (tricot design outside ClimMob) | 23 | 3,641 | 2013 to 2026 |
+| ClimMob projects (platform exports and curated spreadsheets) | 671 | 116,406 | 2012 to 2026 |
+| Partner spreadsheets, ODK and FormShare forms and video-based ranking surveys (tricot design outside ClimMob) | 43 | 4,809 | 2013 to 2025 |
+| Researcher-managed multi-environment trial (CIRAD Dataverse) | 1 | 370 | 2022 to 2025 |
 | Breeding database exports and PVS spreadsheets (researcher-managed companion data) | 47 | 513 | 2011 to 2023 |
-| Total | 596 | 94,763 | 2011 to 2026 |
+| Total | 762 | 122,098 | 2011 to 2026 |
 
 ## From source to release file
 
@@ -128,19 +148,21 @@ Two objections meet any pooled on-farm dataset. The trials are not comparable, a
 
 **Harmonisation of traits and variables.** Every question asked in a trial was mapped to a canonical question in a harmonised question library of 414 entries that the protocols team maintains for all tricot crops [@Cremaschi2026]. The published trait name is the cleaned canonical code, so a yield ranking from Nicaragua in 2014 and one from Rwanda in 2024 share one name and one identifier. The label as asked is preserved in `trait_original`, and the identifier in `trait_id`, so every harmonised name traces back to its source. Where a Crop Ontology term exists for the crop and trait, its identifier is attached to the variable definition [@Pietragalla2024]. Labels with no canonical match keep an English name and an empty identifier, and are listed as open questions for the producer.
 
-**Standard names, units and places.** A harmonised code is still not one name per concept, since the same trait was asked under several codes, in several languages and in several units. One of us (R.J.H.) reviewed every trait, site variable, collection moment, unit, place name and categorical answer of the dataset and built lookup tables that the pipeline now applies. Traits and site variables take one English name per concept, and the name before the change is kept in `trait_original` and in the variable definition. Each collection moment keeps its label and gains a standard stage. Measured values keep the value and unit as recorded and gain the same value in one unit per trait. Yield per area is separated from the weight harvested from a plot, and a yield computed from a plot weight is flagged as derived, with a second flag when the plot area is the protocol size and not a reported one. Place names move to the administrative levels defined for each country, in GADM 4.1 spelling where they match, with the village in a separate column. Categorical answers of the site table have one spelling, in English. Site dates are changed only when they are clear typing errors and the other sites of the trial leave exactly one possible correction, which changed 25 dates and left 39 suspect dates listed for the producers.
+**Standard names, units and places.** A harmonised code is still not one name per concept, since the same trait was asked under several codes, in several languages and in several units. One of us (R.J.H.) reviewed every trait, site variable, collection moment, unit, place name and categorical answer of the dataset and built lookup tables that the pipeline now applies. Traits and site variables take one English name per concept, and the name before the change is kept in `trait_original` and in the variable definition. Each collection moment keeps its label and gains a standard stage. Measured values keep the value and unit as recorded and gain the same value in one unit per trait. Yield per area is separated from the weight harvested from a plot, and a yield computed from a plot weight is flagged as derived, with a second flag when the plot area is the protocol size and not a reported one. Place names move to the administrative levels defined for each country, in GADM 4.1 spelling where they match, with the village in a separate column. Categorical answers of the site table have one spelling, in English. Site dates are changed only when they are clear typing errors and the other sites of the trial leave exactly one possible correction, which changed 46 dates and left 198 suspect dates listed for the producers.
 
-**Personal data.** Names, relatives' names, phone numbers, device identifiers, photographs, enumerator identities and free text are never exported. Administrative names and local variety names are kept. Gender and age are published as categories. Coordinates are checked against the national boundary, and points outside the country, with swapped axes or a flipped sign are removed and flagged. Every site coordinate is then rounded to two decimals, which places the published point within about 800 m of the recorded one and gives the same point on every run. Where the recorded point lies more than 3 km from the point published in the 2025 pilot release, because the form was filled away from the farm, the pilot point is kept and rounded. Sites without a coordinate take the mean of other located sites in the same village or district before rounding, with the source and the spread of the pool recorded in `geo_source` and `geo_uncertainty`. In this release 88,323 sites carry a point and 15,029 do not, the latter mostly consumer and concept tests and early India trials that recorded no village name.
+**Personal data.** Names, relatives' names, phone numbers, device identifiers, photographs, enumerator identities and free text are never exported. Administrative names and local variety names are kept. Gender and age are published as categories. Coordinates are checked against the national boundary, and points outside the country, with swapped axes or a flipped sign are removed and flagged. Every site coordinate is then rounded to two decimals, which places the published point within about 800 m of the recorded one and gives the same point on every run. Where the recorded point lies more than 3 km from the point published in the 2025 pilot release, because the form was filled away from the farm, the pilot point is kept and rounded. Sites without a coordinate take the mean of other located sites in the same village or district before rounding, with the source and the spread of the pool recorded in `geo_source` and `geo_uncertainty`. In this release 118,039 sites carry a point and 3,059 do not, the latter mostly consumer and concept tests and early India trials that recorded no village name.
 
 **Identifiers.** The trial identifier is the only identity of a trial. Current ClimMob projects keep their 12-character hexadecimal project id. Older trials receive the first 11 hexadecimal characters of the MD5 hash of the country code and the original project code, followed by the letter v. The id has the same length and alphabet as a current id, cannot collide with one and reproduces itself on every run, which is how duplicates across sources were found. Sites are identified as trial id plus package number, and plots as the package letter A, B or C.
 
-**Direction of rankings.** Some legacy forms asked which option was worst in the first column and best in the second, and some traits, such as faster maturity, can be valued in either direction. A check compares, at every site, the option ranked best for a trait with the option ranked best overall. Traits farmers value agree with the overall choice well above chance, and the median agreement of a trait across all trials describes how it normally behaves. A trait that agrees elsewhere but, in one trial, is the overall worst on more than half of at least 40 sites is reversed and every affected row is flagged `direction_inverted`. Ten trait and trial pairs were reversed. The same check exposed three bread wheat trials from India in 2014 whose answers are shifted across columns and cannot be repaired without the paper forms. They are published with a `consistency_warning` in their metadata.
+**Direction of rankings.** Some legacy forms asked which option was worst in the first column and best in the second, and some traits, such as faster maturity, can be valued in either direction. A check compares, at every site, the option ranked best for a trait with the option ranked best overall. Traits farmers value agree with the overall choice well above chance, and the median agreement of a trait across all trials describes how it normally behaves. A trait that agrees elsewhere but, in one trial, is the overall worst on more than half of at least 40 sites is reversed and every affected row is flagged `direction_inverted`. Ten trait and trial pairs were reversed. The same check exposed three bread wheat trials from India in 2014 whose answers are shifted across columns and cannot be repaired without the paper forms. They are published with a `consistency_warning` in their metadata. Two other files carry one, a common bean trial of Ethiopia where plant architecture runs against overall preference and the Madagascar rice trial, whose ranks are top-three choices rather than triads.
 
-**Producers, contributors and funders.** Where the source recorded no producer, the principal investigator of the ClimMob project and the project code decide, with the confidence and the evidence recorded in a reviewed table. An inferred producer carries an `attribution` note in the file, so a reader tells it from a stated one. Organisations were resolved against the Research Organization Registry; 21 of the 28 producers have a ROR identifier. Contributors follow the DataCite contributor types, with the authors of the publication that first used the data as project members, the person who curated the data as data curator and the data managers as such. Funders carry the award title and number where known. 460 trials name their funder, the largest being the Ministry of Foreign Affairs of the Netherlands (214 trials), BMZ (100), the Indian Council of Agricultural Research (92), the McKnight Foundation (79), the Gates Foundation (63), the CGIAR Research Program on Climate Change, Agriculture and Food Security (40), the Global Environment Facility (22), Norad (21), SDC (21) and USAID (21).
+**Lost plots, weights and the farmer's own variety.** The ClimMob forms have no conditional questions, so a farmer whose plot was lost still had to rank it, and the form filled the middle rank. Lost plots are identified from the farmer's own answer, never from a missing weight, since metric yield is often measured on a sample of farms only. A lost plot ranked worst or best is kept as data and flagged `lost_plot_ranked_worst` or `lost_plot_ranked_best`, the middle rank the form imposed is removed and the comparison of the two surviving plots is kept as a pair flagged `pairwise_after_lost_plot`, and rankings are removed where all three plots were lost. A zero plot weight is read as not recorded and left out. Weights are collected by technicians and rankings by farmers, and `metadata.variables` names the observer of each. Where a trial compared each option with the farmer's own variety, the answer is stored as a pair of ranks for the plot, one row for the option and one for the genotype `Farmer variety`, with ties ranked equal, so the comparison enters the same ranking models as the triads. A fifth, optional table, `submission_data`, gives for each site and form a pseudonymous code of the account that submitted it and the day of submission, so an analyst can model enumerator effects without any identity leaving ClimMob.
 
-**Companion data.** Researcher-managed trials on the same genotypes are published in the same schema with `pvs` or `station` in the file name and `management = researcher-managed` in the index. Each companion file lists in `metadata.companion_of` the tricot trials it relates to, and each tricot file lists in `metadata.companions` the companion files that carry data on its genotypes, with the shared genotype names. Measurements made on genotypes outside the trial design, such as laboratory assays of a food product, go to a `genotype_data` table in the tricot file itself. The three tables share the same observation columns, so an analyst joins them on `genotype_name` to fit models with item covariates.
+**Producers, contributors and funders.** Where the source recorded no producer, the principal investigator of the ClimMob project and the project code decide, with the confidence and the evidence recorded in a reviewed table. An inferred producer carries an `attribution` note in the file, so a reader tells it from a stated one. Organisations were resolved against the Research Organization Registry; 23 of the 42 producers have a ROR identifier. Contributors follow the DataCite contributor types, with the authors of the publication that first used the data as project members, the person who curated the data as data curator and the data managers as such. Funders carry the award title and number where known. 581 trials name their funder, the largest being the Ministry of Foreign Affairs of the Netherlands (214 trials), the Gates Foundation (137), the Indian Council of Agricultural Research (112), BMZ (97), the McKnight Foundation (79), the CGIAR Research Program on Climate Change, Agriculture and Food Security (40), the Global Environment Facility (38), the Research Institute of Organic Agriculture (FiBL) through SDC (33), CGIAR (33) and USAID (23).
 
-**Review before release.** The processed files were reviewed as a whole before this release. Variable names were cleaned of question identifiers, genotype names of crop prefixes, spellings merged within trials, taxa given one spelling per crop and placeholders set to null. Every open question that the data could answer was answered and marked as decided, 176 proposed answers were sent to the producers for confirmation and 104 questions remain open, mostly release years of varieties, author lists, plot sizes and units. Thirty-seven further trials with 7,409 sites were processed but held back pending the approval of their producers. They will enter the next version.
+**Companion data.** Researcher-managed trials on the same genotypes are published in the same schema in their own folder, `companion/<kind>/<crop>/`, with `pvs` or `station` in the file name and `management = researcher-managed` in their index, so `data/` holds tricot trials only. One table, `companion/links.csv`, has a row for each pair of a tricot trial and a companion trial, with the shared genotypes, villages and seasons that link them, and `companion/genotype-links.csv` lists the shared genotype names. Companion files keep `metadata.companion_of`, from which both tables are built, and tricot files carry no companion list, so a tricot file never changes when a companion trial is added or withheld. Measurements made on genotypes outside the trial design, such as laboratory assays of a food product, go to a `genotype_data` table in the tricot file itself. The three tables share the same observation columns, so an analyst joins them on `genotype_name` to fit models with item covariates.
+
+**Review before release.** The processed files were reviewed as a whole before this release. Variable names were cleaned of question identifiers, genotype names of crop prefixes, spellings merged within trials, taxa given one spelling per crop and placeholders set to null. Every open question that the data could answer was answered and marked as decided, 176 proposed answers were sent to the producers for confirmation and 104 questions remain open, mostly release years of varieties, author lists, plot sizes and units. Eighteen further trials with 9,696 sites were processed but held back pending the approval of their producers. They will enter the next version.
 
 ## Standard operating procedures
 
@@ -150,40 +172,41 @@ Most trials in this release predate the first published collection of tricot sta
 
 The release is published on GitHub at AgrDataSci/tricot-data and archived on Zenodo under the concept DOI 10.5281/zenodo.17112491 [@deSousa2025data]. The concept DOI always resolves to the latest version. The version DOI of this release, [10.5281/zenodo.XX], identifies the exact files described in this Data Descriptor. The GitHub release is tagged with the same version, and the Zenodo record holds the full data, never only a link. All files are released under CC0 1.0.
 
-**Layout.** `datasets.csv` at the repository root is the finding aid, one row per trial with the trial id, crop and taxon, country, data producer, start and end dates, trial type and management, objective, numbers of participants, sites, genotypes and observation rows, the collection moments, the ranked traits, the size in megabytes, the licence and the path to fetch. Trial files sit in `data/<crop>/` and are named `<crop>-[kind-]<iso3>-<trial_id>.json`, where `kind` is `pvs` or `station` for companion data. Crop, country and year do not identify a trial, 313 of the 366 legacy files share all three with another file, so the trial id closes every name and no user composes a file name by hand. `metadata/` holds the JSON Schema, the data dictionary, the DataCite metadata of the release and `embargoed-trials.csv`, the register of trials whose data wait for a publication, `decisions/` the decision records of the pipeline, and `docs/` the map and this paper. The release is 1.0 GB of minified JSON. A single trial file is read with any JSON parser, and a user fetches the five trials they need, not the whole set.
+**Layout.** `datasets.csv` at the repository root is the finding aid, one row per trial with the trial id, crop and taxon, country, data producer, start and end dates, trial type and management, objective, numbers of participants, sites, genotypes and observation rows, the collection moments, the ranked traits, the size in megabytes, the licence and the path to fetch. Trial files sit in `data/<crop>/` and are named `<crop>-<iso3>-<trial_id>.json`. Companion files sit in `companion/<kind>/<crop>/` and are named `<crop>-<kind>-<iso3>-<trial_id>.json`, where `kind` is `pvs` or `station`, with their own `datasets.csv` and the two link tables. Crop, country and year do not identify a trial, 313 of the 366 legacy files share all three with another file, so the trial id closes every name and no user composes a file name by hand. `metadata/` holds the JSON Schema, the data dictionary, the DataCite metadata of the release and `embargoed-trials.csv`, the register of trials whose data wait for a publication, `decisions/` the decision records of the pipeline, and `docs/` the map and this paper. The release is 1.4 GB of minified JSON. A single trial file is read with any JSON parser, and a user fetches the five trials they need, not the whole set.
 
-**File structure.** Every trial file follows the same release schema with up to four parts (Table 2). `metadata` describes the trial, `site_data` has one row per site, `plot_data` is the long table of observations and `genotype_data` holds measurements on genotypes outside the trial design. The files hold observations only; model estimates such as Plackett-Luce log-worths are left to the analyses that use them. Site and plot rows link through `site_id`, genotype rows through `genotype_name`, and `metadata.variables` lists and describes every column of the three tables with its harmonised question id, Crop Ontology term, value type and unit. Every file states its schema version, the version and date of the release, the export script and interpreter that produced it, the concept DOI and the licence, so a file found anywhere identifies the dataset it belongs to.
+**File structure.** Every trial file follows the same release schema with up to five parts (Table 2). `metadata` describes the trial, `site_data` has one row per site, `plot_data` is the long table of observations, `genotype_data` holds measurements on genotypes outside the trial design and `submission_data` says which pseudonymous account submitted each form of a site, and when. The files hold observations only; model estimates such as Plackett-Luce log-worths are left to the analyses that use them. Site and plot rows link through `site_id`, genotype rows through `genotype_name`, and `metadata.variables` lists and describes every column of the three tables with its harmonised question id, Crop Ontology term, value type and unit. Every file states its schema version, the version and date of the release, the export script and interpreter that produced it, the concept DOI and the licence, so a file found anywhere identifies the dataset it belongs to.
 
 **Table 2. Organisation of the trial files.**
 
 | Component | Record unit | Principal contents |
 |---|---|---|
-| metadata | One object per trial | Trial id, code, title, type, objective, source platform and collection moments; start and end dates; bounding box and location privacy method; data producer with ROR id, principal investigator and programme; contributors with ORCID and DataCite type; crop and taxon; participants by gender; genotypes with role, release year and origin; funders with award; links to companion files; one definition per variable with harmonised id, ontology term, value type and unit; changelog |
+| metadata | One object per trial | Trial id, code, title, type, objective, source platform and collection moments; start and end dates; bounding box and location privacy method; data producer with ROR id, principal investigator and programme; contributors with ORCID and DataCite type; crop and taxon; participants by gender; genotypes with role, release year and origin; funders with award; for companion files, the tricot trials they relate to; one definition per variable with its observer, harmonised id, ontology term, value type and unit; changelog |
 | site_data | One row per site (farm, household or station plot) | site_id, trial id, country, crop, rounded longitude and latitude with source, uncertainty and flag, adm1 to adm5 and location, planting and harvest dates, plot area and its source, registration and survey variables |
-| plot_data | One row per site, plot, collection moment and trait | site_id, plot (A, B, C or station plot), genotype_name, collection moment and days after planting, trait, trait_id, trait_original, value, value_type (rank, numeric, categorical, date, vs_local, multiple), unit, flag, and for measured values value_standard and unit_standard |
+| plot_data | One row per site, plot, collection moment and trait | site_id, plot (A, B, C or station plot), genotype_name, collection moment and days after planting, trait, trait_id, trait_original, value, value_type (rank, numeric, categorical, date, multiple), unit, flag, and for measured values value_standard and unit_standard; the comparison with the farmer's own variety as a pair of ranks with the genotype `Farmer variety` |
 | genotype_data | One row per genotype, trait and replicate | Measurements made outside the trial design, such as laboratory assays of the product |
+| submission_data | One row per site and form, in the files that have it | Pseudonymous code of the submitting account, stable within the trial, and the day of submission |
 
-**Coverage.** The dataset holds 597 trial files from 23 countries and 44 crops, produced by 28 organisations (Figure 1, Table 3, Supplementary Table S1). The 549 farmer-managed tricot trials comprise 540 on-farm variety trials, 8 consumer tests and 1 concept test, with 94,250 sites, each the farm or household of one participant, and 3.21 million observation rows. These counts include one trial under embargo, the 2025 sorghum and common bean intercrop trial of the Scuola Superiore Sant'Anna in western Kenya with 1,000 sites, whose producer holds the data until its own paper is published. It is registered without data in `metadata/embargoed-trials.csv` and its file joins the release once that paper is out. Two cassava files from Nigeria hold one field trial in which the woman and the man of each household were interviewed separately, and their study descriptions say so. The 47 researcher-managed companion trials add 513 station and mother-trial sites. One researcher-managed multi-environment trial of upland rice in Madagascar (CIRAD and FOFIFA, 2022 to 2025) adds 370 farm sites with plot yields, phenology and the farmers' top-three choices among 23 varieties, each with its parentage. Across all files `plot_data` holds 3,347,299 rows, of which 2,465,642 are rankings, 528,386 numeric measurements, 100,445 categorical answers, 108,374 dates and 91,965 comparisons with the local variety, and `genotype_data` holds 7,200 rows. Participants were 27,477 women, 37,521 men and 29,743 whose gender was not recorded. Participant identifiers are specific to each trial, so counts summed across trials are not counts of unique people. The trials cover 6,974 genotype entries, 406 standard trait names and 413 harmonised question identifiers, 41 of them mapped to Crop Ontology terms. Ethiopia (227 trials, 24,887 sites), India (114 trials, 22,950 sites) and Tanzania (57 trials, 9,235 sites) hold the most sites, and bread wheat, common bean, rice, maize and sorghum the most among crops. Trials started every year from 2012 to 2026. The dataset grew in two waves, the pilots and national programmes of 2013 to 2014 and the ClimMob expansion of 2017 to 2019, and added between 6,600 and 8,800 sites per year from 2021 to 2024 (Figure 2).
+**Coverage.** The dataset holds 762 trial files from 29 countries and 59 crops, produced by 42 organisations (Figure 1, Table 3, Supplementary Table S1). The 714 farmer-managed tricot trials comprise 704 on-farm variety trials, 8 consumer tests and 2 concept tests, with 121,215 sites, each the farm or household of one participant, and 4.10 million observation rows. These counts include one trial under embargo, the 2025 sorghum and common bean intercrop trial of the Scuola Superiore Sant'Anna in western Kenya with 1,000 sites, whose producer holds the data until its own paper is published. It is registered without data in `metadata/embargoed-trials.csv` and its file joins the release once that paper is out. Two cassava files from Nigeria hold one field trial in which the woman and the man of each household were interviewed separately, and their study descriptions say so. The 47 researcher-managed companion trials add 513 station and mother-trial sites. One researcher-managed multi-environment trial of upland rice in Madagascar (CIRAD and FOFIFA, 2022 to 2025) adds 370 farm sites with plot yields, phenology and the farmers' top-three choices among 23 varieties, each with its parentage. Across all files `plot_data` holds 4,255,933 rows, of which 3,326,400 are rankings, 618,194 numeric measurements, 96,681 categorical answers, 141,544 dates and 71,721 multiple-choice answers. 152,015 rows compare a plot with the farmer's own variety as pairs of ranks. `genotype_data` holds 7,200 rows, and `submission_data` 20,973 rows in six files. Participants were 36,924 women, 51,119 men and 33,172 whose gender was not recorded. Participant identifiers are specific to each trial, so counts summed across trials are not counts of unique people. The trials cover 9,083 genotype entries and 521 standard trait names, with 362 harmonised question identifiers in the observation tables, 26 of them mapped to Crop Ontology terms. Ethiopia (241 trials, 28,398 sites), India (116 trials, 24,386 sites) and Tanzania (53 trials, 11,749 sites) hold the most sites, and bread wheat, common bean, sorghum, rice and maize the most among crops. Trials started every year from 2012 to 2026. The dataset grew in two waves, the pilots and national programmes of 2013 to 2014 and the ClimMob expansion of 2017 to 2019, and added between 8,300 and 15,200 sites per year from 2021 to 2025 (Figure 2).
 
 **Table 3. Summary of the dataset.**
 
 | Indicator | Value |
 |---|---|
-| Trial files | 597 (549 farmer-managed tricot, 47 researcher-managed companion, 1 researcher-managed multi-environment) |
-| Countries | 23 |
-| Crops | 44 |
-| Data-producing organisations | 28 (21 with ROR identifier) |
-| Sites | 95,133 (94,250 tricot, 513 companion, 370 multi-environment) |
-| Sites with coordinates | 86,293 |
-| Genotype entries | 6,974 |
-| Observation rows in plot_data | 3,347,299 (2,465,642 ranks, 528,386 numeric) |
+| Trial files | 762 (714 farmer-managed tricot, 47 researcher-managed companion, 1 researcher-managed multi-environment) |
+| Countries | 29 |
+| Crops | 59 |
+| Data-producing organisations | 42 (23 with ROR identifier) |
+| Sites | 122,098 (121,215 tricot, 513 companion, 370 multi-environment) |
+| Sites with coordinates | 118,039 |
+| Genotype entries | 9,083 |
+| Observation rows in plot_data | 4,255,933 (3,326,400 ranks, 618,194 numeric) |
 | Rows in genotype_data | 7,200 |
-| Harmonised question identifiers | 413, with 406 standard trait names |
-| Participants by gender | 27,477 women, 37,521 men, 29,743 not stated |
-| Trials with a named funder | 457 |
+| Standard trait names | 521, with 362 harmonised question identifiers |
+| Participants by gender | 36,924 women, 51,119 men, 33,172 not stated |
+| Trials with a named funder | 581 |
 | Trials under embargo until publication, counted above | 1 (1,000 sites) |
-| Trials held in quarantine pending approval | 41 (15,698 sites) |
-| Size | 1.1 GB, minified JSON |
+| Trials held in quarantine pending approval | 18 (9,696 sites) |
+| Size | 1.4 GB, minified JSON |
 | Licence | CC0 1.0 |
 
 # Technical Validation
@@ -192,7 +215,7 @@ Each step of the pipeline carries its own check, with counts, in the decision re
 
 **Design integrity.** Every tricot site holds exactly three plots of distinct genotypes from the trial pool, and every ranking is a complete order of those three. Ties, incomplete answers and package codes used by two participants with different answers were dropped at export and counted in the export reports, so no ranking in the release is ambiguous. Legacy trials with fewer than five ranked sites were not published (391 early ClimMob projects holding 30 ranked records in all), nor were 17 Ethiopian projects shown to be copies of another project, matched package by package.
 
-**Consistency.** After the ten documented reversals the direction check returns no further candidate on any trait of any trial. The three inconsistent India wheat trials stay in the release with a machine-readable warning rather than being dropped, because their site, management and yield data remain sound.
+**Consistency.** After the ten documented reversals the direction check returns no further candidate on any trait of any trial. The three inconsistent India wheat trials and the two other files with a warning stay in the release with a machine-readable warning rather than being dropped, because their site, management and yield data remain sound.
 
 **Identity and privacy.** No two files map to the same path, and every file carries the same trial id in its name, its metadata and the index. Every published point lies inside its country. No value in `site_data` matches a phone number or email pattern, and no published column refers to names, phones, device identifiers or photographs.
 
@@ -210,7 +233,7 @@ Each step of the pipeline carries its own check, with counts, in the decision re
 
 **Credit and citation.** CC0 places no legal obligation on users. The community norm the dataset asks for is the one GBIF ([https://www.gbif.org](https://www.gbif.org)) asks of its users. Cite the version DOI you used and name the concept DOI so others find the current one. Cite, alongside the dataset, the publications that first used the trials you reused, which are listed in each file's metadata, and list the trial ids you used in your paper or supplement. Author lists grow with versions, since each Zenodo version carries its own creators, so producers added in a later batch appear from that version on.
 
-**Governance.** Producers approve the release of their trials, and 37 processed trials wait in quarantine for that approval. Personally identifiable information never leaves the ClimMob project owner's control. Local variety names are published because they are part of the agricultural knowledge the trials record, and the dataset makes no claim on the traditional knowledge they carry. The dataset is maintained by two data managers in the margins of other work, which is why the design puts everything into self-describing files and one index, with no database or API to keep alive.
+**Governance.** Producers approve the release of their trials, and 18 processed trials wait in quarantine for that approval. Personally identifiable information never leaves the ClimMob project owner's control. Local variety names are published because they are part of the agricultural knowledge the trials record, and the dataset makes no claim on the traditional knowledge they carry. The dataset is maintained by two data managers in the margins of other work, which is why the design puts everything into self-describing files and one index, with no database or API to keep alive.
 
 **What comes next.** Version 3 will add the quarantined trials, fuller Crop Ontology coverage and the trials run under the published SOPs. Trials collected through speech-based interfaces and trials that link to station data through breeding information systems will enter the same files, since the schema already carries companion links and measured traits. The dataset is one layer of a documented ecosystem that also publishes the protocols that produce the data, the evidence built on them and the analysis workflows that use them, each with its own identifier, so that a user can move from a question to the trials behind the answer.
 
@@ -228,7 +251,7 @@ The authors declare no competing interests.
 
 # Acknowledgements
 
-This work was supported by the Gates Foundation through 1000FARMS (INV-031561), by the Kingdom of Norway through the Global Crop Diversity Trust (BOLD Work Package 7, CONT-1773) and by the CGIAR Digital Transformation Accelerator (2026 Package of Deliverables). The trials themselves were funded by the Ministry of Foreign Affairs of the Netherlands, the Indian Council of Agricultural Research, the McKnight Foundation, the CGIAR Research Program on Climate Change, Agriculture and Food Security, the Global Environment Facility, the Norwegian Agency for Development Cooperation, the German Federal Ministry for Economic Cooperation and Development, the Swiss Agency for Development and Cooperation, the United States Agency for International Development, the Research Council of Norway and the programmes named in each trial file. We thank the farmers who ran the trials, the field agents who collected the data, and Marcia Petraglia, Francesca Guzzo, Elena Zurli, Anastasia Safarian, Karol Araya, Luis Allen, Edith Odhiambo, Lazaro Tango, Brenda Atimango, Rachel Gitau, Esther Wambugu, Maria Gehring, Doreen Yerriah, Barbara Polge and Eszter Szarka (Alliance of Bioversity International & CIAT) for administrative support of the grants that led to this work.
+This work was supported by the Gates Foundation through 1000FARMS (INV-031561), by the Kingdom of Norway through the Global Crop Diversity Trust (BOLD Work Package 7, CONT-1773) and by the CGIAR Digital Transformation Accelerator (2026 Package of Deliverables). The trials themselves were funded by the Ministry of Foreign Affairs of the Netherlands, the Indian Council of Agricultural Research, the McKnight Foundation, the CGIAR Research Program on Climate Change, Agriculture and Food Security, the Global Environment Facility, the Norwegian Agency for Development Cooperation, the German Federal Ministry for Economic Cooperation and Development, the Swiss Agency for Development and Cooperation through the Research Institute of Organic Agriculture (FiBL), the Global Crop Diversity Trust, the United States Agency for International Development, the Research Council of Norway and the programmes named in each trial file. We thank the farmers who ran the trials, the field agents who collected the data, and Marcia Petraglia, Francesca Guzzo, Elena Zurli, Anastasia Safarian, Karol Araya, Luis Allen, Edith Odhiambo, Lazaro Tango, Brenda Atimango, Rachel Gitau, Esther Wambugu, Maria Gehring, Doreen Yerriah, Barbara Polge and Eszter Szarka (Alliance of Bioversity International & CIAT) for administrative support of the grants that led to this work.
 
 # References
 
@@ -243,51 +266,66 @@ This work was supported by the Gates Foundation through 1000FARMS (INV-031561), 
 
 | Crop | Taxon | Countries | Trials | Sites | Years |
 |---|---|---|---|---|---|
-| Bread wheat | *Triticum aestivum* L. | ETH, IND, RWA | 54 | 17,574 | 2012 to 2024 |
-| Common bean | *Phaseolus vulgaris* L. | CRI, ETH, GTM, HND, IND, MOZ, NIC, RWA, TZA, UGA | 98 | 11,024 | 2012 to 2024 |
-| Rice | *Oryza sativa* L. | IND | 28 | 8,226 | 2013 to 2025 |
-| Maize | *Zea mays* L. | ETH, GHA, GTM, HND, IND, KEN, RWA, TZA, ZMB | 53 | 7,857 | 2015 to 2025 |
-| Sorghum | *Sorghum bicolor* (L.) Moench | ETH, IND, KEN, NGA, RWA, TZA | 38 | 6,230 | 2013 to 2025 |
-| Groundnut | *Arachis hypogaea* L. | GHA, NGA, TZA, UGA, ZMB | 19 | 5,231 | 2016 to 2025 |
-| Sweetpotato | *Ipomoea batatas* (L.) Lam. | GHA, MOZ, UGA | 35 | 4,901 | 2020 to 2026 |
-| Teff | *Eragrostis tef* (Zucc.) Trotter | ETH | 44 | 4,868 | 2017 to 2019 |
-| Amaranth | *Amaranthus* spp. | BEN, IND, MLI, TZA | 13 | 4,088 | 2019 to 2024 |
-| Cassava | *Manihot esculenta* Crantz | CMR, COD, COL, NGA, RWA, TZA, UGA | 14 | 3,644 | 2019 to 2024 |
-| Cowpea | *Vigna unguiculata* (L.) Walp. | BFA, GHA, NGA | 12 | 2,716 | 2021 to 2025 |
-| Finger millet | *Eleusine coracana* (L.) Gaertn. | ETH, IND, KEN, UGA | 22 | 2,624 | 2017 to 2025 |
-| Faba bean | *Vicia faba* L. | ETH | 19 | 2,129 | 2017 to 2019 |
-| Durum wheat | *Triticum turgidum* subsp. *durum* (Desf.) Husn. | ETH | 13 | 2,113 | 2013 to 2019 |
-| Barley | *Hordeum vulgare* L. | ETH, IND | 19 | 1,958 | 2017 to 2019 |
+| Bread wheat | *Triticum aestivum* L. | ETH, IND, NGA, RWA, TZA | 57 | 18,093 | 2012 to 2026 |
+| Common bean | *Phaseolus vulgaris* L. | CRI, ECU, ETH, GTM, HND, IND, MOZ, NIC, RWA, TZA, UGA | 103 | 11,195 | 2012 to 2025 |
+| Sorghum | *Sorghum bicolor* (L.) Moench | BFA, ETH, GHA, IND, KEN, NGA, RWA, SEN, TZA, UGA, ZMB | 54 | 10,566 | 2013 to 2026 |
+| Rice | *Oryza sativa* L. | ECU, IND | 37 | 9,068 | 2013 to 2026 |
+| Maize | *Zea mays* L. | BEN, ECU, ETH, GHA, GTM, HND, IND, KEN, RWA, TZA, ZMB, ZWE | 66 | 8,968 | 2015 to 2026 |
+| Sweetpotato | *Ipomoea batatas* (L.) Lam. | GHA, KEN, MOZ, NGA, UGA | 41 | 6,432 | 2019 to 2026 |
+| Groundnut | *Arachis hypogaea* L. | BFA, GHA, MWI, NGA, SEN, TGO, TZA, UGA, ZMB | 28 | 6,405 | 2016 to 2026 |
+| Teff | *Eragrostis tef* (Zucc.) Trotter | ETH | 45 | 4,948 | 2017 to 2025 |
+| Cassava | *Manihot esculenta* Crantz | CMR, COD, COL, MWI, NGA, RWA, TZA, UGA | 19 | 4,832 | 2019 to 2024 |
+| Cowpea | *Vigna unguiculata* (L.) Walp. | BFA, GHA, NGA, UGA, ZMB | 21 | 4,754 | 2021 to 2026 |
+| Durum wheat | *Triticum turgidum* subsp. *durum* (Desf.) Husn. | ETH | 18 | 4,407 | 2013 to 2023 |
+| Amaranth | *Amaranthus* spp. | BEN, IND, MLI, TZA | 15 | 4,148 | 2019 to 2024 |
+| Finger millet | *Eleusine coracana* (L.) Gaertn. | ETH, IND, KEN, TZA, UGA | 28 | 3,844 | 2017 to 2025 |
+| Soybean | *Glycine max* (L.) Merr. | BEN, ETH, MWI, NGA, RWA, UGA, ZMB | 15 | 2,973 | 2019 to 2026 |
+| Faba bean | *Vicia faba* L. | ETH | 21 | 2,629 | 2017 to 2023 |
+| Barley | *Hordeum vulgare* L. | ETH, IND | 21 | 2,227 | 2017 to 2019 |
 | Okra | *Abelmoschus* spp. | BEN, MLI | 4 | 1,874 | 2022 to 2023 |
-| Jute mallow | *Corchorus* spp. | BEN, MLI | 4 | 1,292 | 2022 to 2023 |
-| Forages | mixed species | ETH, LAO, RWA | 4 | 1,204 | 2022 to 2025 |
-| Potato | *Solanum tuberosum* L. | NGA, RWA | 7 | 950 | 2020 to 2023 |
-| Pearl millet | *Cenchrus americanus* (L.) Morrone | IND, NGA | 5 | 680 | 2019 to 2025 |
-| Chickpea | *Cicer arietinum* L. | ETH, IND, TZA | 10 | 664 | 2017 to 2025 |
+| Millets | several | KEN | 1 | 1,500 | 2025 |
+| Jute mallow | *Corchorus* spp. | BEN, MLI | 5 | 1,472 | 2022 to 2024 |
+| Potato | *Solanum tuberosum* L. | ECU, NGA, RWA | 9 | 1,276 | 2020 to 2026 |
+| Forages | mixed species | ETH, LAO, RWA | 5 | 1,218 | 2022 to 2025 |
+| Velvet bean | *Mucuna pruriens* (L.) DC. | KEN | 2 | 954 | 2025 |
+| Pearl millet | *Cenchrus americanus* (L.) Morrone | BFA, GHA, IND, NGA | 10 | 908 | 2019 to 2026 |
+| Chickpea | *Cicer arietinum* L. | ETH, IND, TZA | 14 | 824 | 2017 to 2025 |
+| African eggplant | *Solanum aethiopicum* L. | RWA, TZA | 4 | 705 | 2024 to 2025 |
+| Tomato | *Solanum lycopersicum* L. | BEN, RWA | 3 | 544 | 2024 to 2026 |
+| Pigeonpea | *Cajanus cajan* (L.) Millsp. | KEN, MWI, UGA | 3 | 502 | 2024 to 2025 |
 | Mixed vegetables | several | KEN | 1 | 370 | 2018 |
-| African eggplant | *Solanum aethiopicum* L. | TZA | 1 | 300 | 2024 |
-| Soybean | *Glycine max* (L.) Merr. | ETH, RWA, UGA | 3 | 263 | 2019 to 2024 |
-| Tomato | *Solanum lycopersicum* L. | BEN | 1 | 200 | 2024 |
+| Spider plant | *Gynandropsis gynandra* (L.) Briq. | TZA | 1 | 300 | 2026 |
+| Little millet | *Panicum sumatrense* Roth ex Roem. & Schult. | IND | 5 | 246 | 2024 to 2025 |
+| Cabbage | *Brassica oleracea* L. | RWA | 2 | 236 | 2025 |
+| Onion | *Allium cepa* L. | RWA | 3 | 213 | 2025 to 2026 |
 | Chili pepper | *Capsicum* spp. | BEN | 1 | 200 | 2024 |
 | Field pea | *Pisum sativum* L. | ETH | 3 | 171 | 2018 to 2019 |
-| Little millet | *Panicum sumatrense* Roth ex Roem. & Schult. | IND | 3 | 146 | 2025 |
+| Mustard | *Brassica juncea* (L.) Czern.; *Brassica rapa* L. | IND | 4 | 168 | 2020 to 2022 |
+| Beetroot | *Beta vulgaris* L. | RWA | 3 | 167 | 2025 to 2026 |
+| Foxtail millet | *Setaria italica* (L.) P.Beauv. | IND | 3 | 151 | 2024 to 2025 |
+| Mung bean | *Vigna radiata* (L.) R.Wilczek | IND | 3 | 140 | 2019 to 2024 |
+| Banana | *Musa* spp. | GLP, TZA | 3 | 140 | 2023 to 2024 |
+| Sweet pepper | *Capsicum annuum* L. | RWA | 1 | 135 | 2026 |
+| Kodo millet | *Paspalum scrobiculatum* L. | IND | 2 | 130 | 2024 |
+| Carrot | *Daucus carota* L. | RWA | 2 | 120 | 2025 to 2026 |
+| Barnyard millet | *Echinochloa frumentacea* Link | IND | 2 | 100 | 2024 |
 | Lentil | *Lens culinaris* Medik. | ETH | 1 | 94 | 2018 |
+| Moth bean | *Vigna aconitifolia* (Jacq.) Marechal | IND | 2 | 89 | 2019 to 2024 |
 | Sesame | *Sesamum indicum* L. | ETH, IND | 2 | 89 | 2019 |
 | Black cumin | *Nigella sativa* L. | ETH | 2 | 73 | 2018 to 2019 |
+| Silvopastoral models | several | ECU | 1 | 70 | 2026 |
+| Plantain | *Musa* spp. | CIV | 1 | 66 | 2025 |
+| Small millets | *Paspalum scrobiculatum* L.; *Panicum sumatrense* Roth ex Roem. & Schult. | IND | 4 | 65 | 2019 to 2021 |
 | Tepary bean | *Phaseolus acutifolius* A.Gray | GTM | 1 | 63 | 2017 |
+| Yam | *Dioscorea* spp. | UGA | 1 | 60 | 2025 |
 | Horse gram | *Macrotyloma uniflorum* (Lam.) Verdc. | IND | 2 | 53 | 2019 to 2025 |
+| Lablab | *Lablab purpureus* (L.) Sweet | IND | 1 | 50 | 2024 |
+| Black gram | *Vigna mungo* (L.) Hepper | IND | 4 | 50 | 2019 to 2022 |
 | Noug | *Guizotia abyssinica* (L.f.) Cass. | ETH | 1 | 50 | 2018 |
-| Foxtail millet | *Setaria italica* (L.) P.Beauv. | IND | 1 | 50 | 2025 |
-| Kodo millet | *Paspalum scrobiculatum* L. | IND | 1 | 47 | [XX] |
-| Pigeonpea | *Cajanus cajan* (L.) Millsp. | KEN | 1 | 41 | 2024 |
-| Mung bean | *Vigna radiata* (L.) R.Wilczek | IND | 1 | 40 | 2019 |
-| Moth bean | *Vigna aconitifolia* (Jacq.) Marechal | IND | 1 | 40 | 2019 |
+| Bambara groundnut | *Vigna subterranea* (L.) Verdc. | GHA | 1 | 45 | 2026 |
 | Oat | *Avena sativa* L. | ETH | 1 | 33 | 2019 |
-| Banana | *Musa* spp. | GLP | 1 | 28 | 2023 |
-| Black gram | *Vigna mungo* (L.) Hepper | IND | 2 | 20 | 2019 |
-| Small millets | *Paspalum scrobiculatum* L.; *Panicum sumatrense* | IND | 2 | 20 | 2019 |
 | Rice bean | *Vigna umbellata* (Thunb.) Ohwi & H.Ohashi | IND | 1 | 12 | 2019 |
-| **Total** | | **22 countries** | **549** | **94,250** | **2012 to 2026** |
+| **Total** | | **28 countries** | **714** | **121,215** | **2012 to 2026** |
 
 **Supplementary Table S2. Authors, affiliations and ORCID iDs.** Authors appear in the order of the author list. An empty cell means no ORCID iD is on record for the author.
 
@@ -299,31 +337,40 @@ This work was supported by the Gates Foundation through 1000FARMS (INV-031561), 
 | Rekiya O. Abdulmalik | Ahmadu Bello University | [0000-0002-4197-3453](https://orcid.org/0000-0002-4197-3453) |
 | Erna Abidin | Reputed Agriculture 4 Development Stichting and Foundation | [0000-0002-8236-1437](https://orcid.org/0000-0002-8236-1437) |
 | Enoch G. Achigan-Dako | University of Abomey-Calavi | [0000-0002-5493-0516](https://orcid.org/0000-0002-5493-0516) |
+| Adeyinka Adewumi | International Institute of Tropical Agriculture |  |
 | Joseph Adjebeng-Danquah | Savanna Agricultural Research Institute | [0000-0002-9472-0636](https://orcid.org/0000-0002-9472-0636) |
 | Joseph Adonia | Tanzania Agricultural Research Institute |  |
 | Jonathan Agawini | Savanna Agricultural Research Institute |  |
 | Afolabi Agbona | International Institute of Tropical Agriculture |  |
 | Lys Amavi Aglinglo | World Vegetable Center | [0009-0005-1515-4699](https://orcid.org/0009-0005-1515-4699) |
+| Philip Agrengsore | CSIR-Savanna Agricultural Research Institute |  |
 | Amilcar Aguilar | Centro Agronómico Tropical de Investigación y Enseñanza | [0000-0002-5177-6963](https://orcid.org/0000-0002-5177-6963) |
 | Hauwa Oziohu Ahmed | Institute for Agricultural Research |  |
 | Daniel Akansake | International Potato Center |  |
+| Temesgen Alene | Bioversity International |  |
 | Chinedozi Amaefula | Cornell University; National Root Crops Research Institute |  |
+| Mercy Ambani | Seed Savers Network Kenya |  |
+| Digna Andrade | Inter-American Institute for Cooperation on Agriculture |  |
 | Robert Santiago Andrade Lopez | International Center for Tropical Agriculture | [0000-0002-5764-3854](https://orcid.org/0000-0002-5764-3854) |
 | Stephen Angudubo | Bioversity International | [0009-0002-4699-9094](https://orcid.org/0009-0002-4699-9094) |
+| Luis Arevalo | Inter-American Institute for Cooperation on Agriculture |  |
 | Elizabeth Arnaud | Bioversity International | [0000-0002-6020-5919](https://orcid.org/0000-0002-6020-5919) |
 | Ophelia Asirifi | Savanna Agricultural Research Institute |  |
 | Teshale M. Assefa | International Center for Tropical Agriculture | [0000-0003-4574-7186](https://orcid.org/0000-0003-4574-7186) |
+| Peter Anabire Asungre | CSIR-Savanna Agricultural Research Institute |  |
+| Sharifatou Atchade | University of Parakou |  |
 | Elly Ouma Atieno | International Potato Center | [0000-0002-4354-1785](https://orcid.org/0000-0002-4354-1785) |
 | Mary Atieno | International Center for Tropical Agriculture | [0000-0001-7810-5118](https://orcid.org/0000-0001-7810-5118) |
 | Patrick Attamah | Savanna Agricultural Research Institute |  |
 | Mathieu Ayenan | World Vegetable Center | [0000-0001-5774-9029](https://orcid.org/0000-0001-5774-9029) |
 | Adventina Babu | Tanzania Agricultural Research Institute |  |
+| Modom Banla | Institut Togolais de Recherche Agronomique |  |
 | Mirna Barrios | Centro Agronómico Tropical de Investigación y Enseñanza |  |
 | Benoît Joseph Batieno | Institut de l'Environnement et de Recherches Agricoles |  |
 | Irene Bayiyana | National Crop Resources Research Institute | [0000-0002-1233-3692](https://orcid.org/0000-0002-1233-3692) |
 | Abolore Bello | International Institute of Tropical Agriculture | [0000-0002-8871-6163](https://orcid.org/0000-0002-8871-6163) |
-| Chiedozie Egesi | National Root Crops Research Institute | [0000-0002-9063-2727](https://orcid.org/0000-0002-9063-2727) |
-| Mohammed Hassena Beko | Wageningen University & Research |  |
+| Rahul Bhardwaj | Agriculture University, Jodhpur | [0000-0001-9648-8562](https://orcid.org/0000-0001-9648-8562) |
+| Rakesh Bhardwaj | ICAR-National Bureau of Plant Genetic Resources | [0000-0002-0264-7057](https://orcid.org/0000-0002-0264-7057) |
 | Papias Binagwa | Tanzania Agricultural Research Institute |  |
 | Gareth Borman | Wageningen University & Research | [0000-0001-7018-2266](https://orcid.org/0000-0001-7018-2266) |
 | Ousmane Boukar | International Institute of Tropical Agriculture | [0000-0003-0234-4264](https://orcid.org/0000-0003-0234-4264) |
@@ -333,27 +380,35 @@ This work was supported by the Gates Foundation through 1000FARMS (INV-031561), 
 | Jill E. Cairns | International Maize and Wheat Improvement Center | [0000-0002-2735-3485](https://orcid.org/0000-0002-2735-3485) |
 | Edward Carey | Reputed Agriculture 4 Development Stichting and Foundation | [0000-0003-1007-2529](https://orcid.org/0000-0003-1007-2529) |
 | Sergio Antonio Castro-Pacheco | Centre de coopération internationale en recherche agronomique pour le développement; Centre National de la Recherche Appliquée au Développement Rural | [0000-0001-5946-289X](https://orcid.org/0000-0001-5946-289X) |
+| Grace K Catucuamba-Tuquerrez | Inter-American Institute for Cooperation on Agriculture |  |
 | Bounthavy Chaleunsouk | National Agriculture and Forestry Research Institute |  |
+| Angela Chanataxi | Inter-American Institute for Cooperation on Agriculture |  |
 | Rachel Chase | Bioversity International | [0000-0002-5859-6455](https://orcid.org/0000-0002-5859-6455) |
 | Néstor Chaves | Universidad de Costa Rica | [0000-0001-8465-8130](https://orcid.org/0000-0001-8465-8130) |
 | Charlotte Chemarin | Centre de coopération internationale en recherche agronomique pour le développement |  |
+| Stephen Mushimwa Chileshe | Zambia Agriculture Research Institute |  |
+| Justus Mtendere Martin Chintu | Department of Agricultural Research Services |  |
 | Allan Coto | MrBot Software Solutions |  |
 | Harouna Coulibaly | Institut d’Economie Rurale | [0009-0003-9366-4171](https://orcid.org/0009-0003-9366-4171) |
 | Gervancio Covele | International Potato Center |  |
 | Almendra Cremaschi | Bioversity International | [0000-0001-8932-5626](https://orcid.org/0000-0001-8932-5626) |
+| Sarah Dalle | Norwegian University of Life Sciences | [0000-0002-8359-4400](https://orcid.org/0000-0002-8359-4400) |
 | Hang Thi Dao | International Center for Tropical Agriculture |  |
 | Roma Rani Das | International Maize and Wheat Improvement Center |  |
 | Happy Daudi | International Maize and Wheat Improvement Center | [0000-0001-5107-6564](https://orcid.org/0000-0001-5107-6564) |
 | Maryam Dawud | Lake Chad Research Institute | [0000-0002-0601-8522](https://orcid.org/0000-0002-0601-8522) |
 | Bert de Boeck | International Potato Center | [0000-0001-5087-2622](https://orcid.org/0000-0001-5087-2622) |
-| Matteo Dell'Acqua | Scuola Superiore Sant'Anna | [0000-0001-5703-8382](https://orcid.org/0000-0001-5703-8382) |
-| Eric K. Dery | International Potato Center | [0000-0003-3890-8383](https://orcid.org/0000-0003-3890-8383) |
 | Hugues de Verdal | Centre de coopération internationale en recherche agronomique pour le développement | [0000-0002-1923-8575](https://orcid.org/0000-0002-1923-8575) |
+| Matteo Dell'Acqua | Scuola Superiore Sant'Anna | [0000-0001-5703-8382](https://orcid.org/0000-0001-5703-8382) |
+| Zinabu Akele Derbew | Afar Pastoral and Agro-Pastoral Research Institute |  |
+| Eric K. Dery | International Potato Center | [0000-0003-3890-8383](https://orcid.org/0000-0003-3890-8383) |
 | Danfing dit Youssouf Diarra | Institut d’Economie Rurale | [0009-0006-0868-6571](https://orcid.org/0009-0006-0868-6571) |
+| Sooganna Dinni | ICAR-Indian Institute of Millets Research | [0009-0001-1907-0231](https://orcid.org/0009-0001-1907-0231) |
 | Aminata Dolo | Institut d’Economie Rurale |  |
 | Hugo Dorado-Betancourt | Wageningen University & Research | [0000-0002-0103-7505](https://orcid.org/0000-0002-0103-7505) |
 | Adam Drucker | Bioversity International | [0000-0002-9800-6800](https://orcid.org/0000-0002-9800-6800) |
 | Gospel Oghosa Edughaen | International Institute of Tropical Agriculture |  |
+| Chiedozie Egesi | National Root Crops Research Institute | [0000-0002-9063-2727](https://orcid.org/0000-0002-9063-2727) |
 | James Ellison | One Acre Fund | [0000-0002-4598-6323](https://orcid.org/0000-0002-4598-6323) |
 | Williams Esuma | National Crop Resources Research Institute | [0000-0003-4842-0605](https://orcid.org/0000-0003-4842-0605) |
 | Carlo Fadda | Bioversity International | [0000-0003-3075-6207](https://orcid.org/0000-0003-3075-6207) |
@@ -361,23 +416,30 @@ This work was supported by the Gates Foundation through 1000FARMS (INV-031561), 
 | Sean Fenstemaker | International Center for Tropical Agriculture |  |
 | Berhanu Fenta | Ethiopian Institute of Agricultural Research |  |
 | Abel Moges Firew | Ethiopian Institute of Agricultural Research |  |
+| Daniel Fonceka | Centre de coopération internationale en recherche agronomique pour le développement |  |
 | Harish Gandhi | International Maize and Wheat Improvement Center | [0000-0002-1304-8877](https://orcid.org/0000-0002-1304-8877) |
 | Sanusi Gaya Mohammed | Bayero University |  |
 | Yosef Gebrehawaryat Kidane | Bioversity International | [0000-0002-6876-7158](https://orcid.org/0000-0002-6876-7158) |
 | Marvin Gomez Cerna | Fundación para la Investigación Participativa con Agricultores de Honduras | [0000-0002-0770-7696](https://orcid.org/0000-0002-0770-7696) |
 | Cécile Grenier | Centre de coopération internationale en recherche agronomique pour le développement |  |
+| Morelia Salome Guamán-Zambrano | Universidad de Cuenca |  |
 | Valentin Guignon | Bioversity International | [0000-0003-0903-6811](https://orcid.org/0000-0003-0903-6811) |
 | Arnab Gupta | Wageningen University & Research | [0000-0002-5672-5735](https://orcid.org/0000-0002-5672-5735) |
+| Mohammed Hassena Beko | Wageningen University & Research |  |
 | Juan Carlos Hernández | Instituto Nacional de Innovación y Transferencia en Tecnología Agropecuaria | [0000-0002-1915-3213](https://orcid.org/0000-0002-1915-3213) |
 | Robert J. Hijmans | University of California | [0000-0001-5872-2872](https://orcid.org/0000-0001-5872-2872) |
 | Aristide Carlos Houdegbe | University of Abomey-Calavi | [0000-0003-3774-5658](https://orcid.org/0000-0003-3774-5658) |
+| Juan Pablo Iñamagua-Uyaguari | Universidad de Cuenca |  |
 | Paula Iragaba | National Crop Resources Research Institute | [0000-0003-3076-7299](https://orcid.org/0000-0003-3076-7299) |
 | Riina Jalonen | Bioversity International | [0000-0003-1669-9138](https://orcid.org/0000-0003-1669-9138) |
 | Jean-Luc Jannink | Cornell University |  |
 | Joseph Simuda Joachim | Tanzania Agricultural Research Institute |  |
+| Rajashree Joshi | BAIF Development Research Foundation |  |
 | Marit Jørgensen | Norwegian Institute of Bioeconomy Research | [0000-0002-6104-124X](https://orcid.org/0000-0002-6104-124X) |
 | Edith Kadege | Tanzania Agricultural Research Institute | [0000-0003-3325-6400](https://orcid.org/0000-0003-3325-6400) |
+| Sandip Kakade | BAIF Development Research Foundation |  |
 | Sylvia Kalemera | International Center for Tropical Agriculture | [0009-0007-7709-8113](https://orcid.org/0009-0007-7709-8113) |
+| Florence Kamwana | Department of Agricultural Research Services |  |
 | Michael Kanaabi | National Crop Resources Research Institute; Makerere University | [0000-0002-8162-6640](https://orcid.org/0000-0002-8162-6640) |
 | Geon Kang | Scuola Superiore Sant'Anna | [0009-0003-3766-277X](https://orcid.org/0009-0003-3766-277X) |
 | George M. Kanyenji | International Maize and Wheat Improvement Center | [0000-0002-8868-2143](https://orcid.org/0000-0002-8868-2143) |
@@ -393,10 +455,12 @@ This work was supported by the Gates Foundation through 1000FARMS (INV-031561), 
 | Joseph Kimisha | Tanzania Agricultural Research Institute |  |
 | Afewerki Y. Kiros | Mekelle University |  |
 | Rachael Kisilu | Kenya Agricultural and Livestock Research Organization |  |
+| Kouame Germain Cyrille Koffi | Centre National de Recherche Agronomique |  |
 | Peter Kulakow | International Institute of Tropical Agriculture | [0000-0002-7574-2645](https://orcid.org/0000-0002-7574-2645) |
 | Heneriko Kulembeka | Tanzania Agricultural Research Institute |  |
 | Basazen Lakew | Ethiopian Biodiversity Institute | [0000-0001-6353-960X](https://orcid.org/0000-0001-6353-960X) |
 | Emmanuel V. Laswai | Tanzania Agricultural Research Institute |  |
+| Muhammad Lawan Umar | Institute for Agricultural Research |  |
 | Eric C. Legba | World Vegetable Center | [0009-0008-8284-0463](https://orcid.org/0009-0008-8284-0463) |
 | Hannele Lindqvist-Kreuze | International Potato Center | [0000-0002-6523-8824](https://orcid.org/0000-0002-6523-8824) |
 | Lewis Machida | Bioversity International | [0000-0002-0012-3997](https://orcid.org/0000-0002-0012-3997) |
@@ -406,99 +470,133 @@ This work was supported by the Gates Foundation through 1000FARMS (INV-031561), 
 | Tessy Ugo Madu | National Root Crops Research Institute | [0000-0002-0098-3567](https://orcid.org/0000-0002-0098-3567) |
 | Reinfrid Maganga | Tanzania Agricultural Research Institute |  |
 | Godwill Makunde | International Potato Center | [0000-0002-9003-7266](https://orcid.org/0000-0002-9003-7266) |
+| Kachalla Kyari Mala | Lake Chad Research Institute |  |
 | Alex Malaala | National Agricultural Research Organisation |  |
 | Dickson Malulu | Tanzania Agricultural Research Institute | [0009-0005-5327-6769](https://orcid.org/0009-0005-5327-6769) |
+| Amare Nega Mamo | Ethiopian Institute of Agricultural Research |  |
 | Rhys Manners | International Institute of Tropical Agriculture | [0000-0003-0213-5462](https://orcid.org/0000-0003-0213-5462) |
 | Marilyn Manrow-Villalobos | MrBot Software Solutions |  |
 | Prem Mathur | Bioversity International |  |
 | Zamira Matumbo | Tanzania Agricultural Research Institute | [0009-0005-4091-782X](https://orcid.org/0009-0005-4091-782X) |
+| Emmanuel Mbeyagala | National Semi-Arid Resources Research Institute |  |
 | Julius Mbiu | Tanzania Agricultural Research Institute |  |
 | Pablo Mejía | Programa de Reconstrucción Rural |  |
 | Thiago Mendes | International Potato Center | [0000-0003-3695-7827](https://orcid.org/0000-0003-3695-7827) |
 | Dejene K. Mengistu | Bioversity International | [0000-0002-5771-6048](https://orcid.org/0000-0002-5771-6048) |
 | Leida Mercado | Centro Agronómico Tropical de Investigación y Enseñanza | [0000-0003-2446-1656](https://orcid.org/0000-0003-2446-1656) |
+| Pierre-André Miafuntila | Programme National Manioc |  |
 | Sarika Mittra | Bioversity International |  |
 | Anna Mlaki | World Vegetable Center |  |
 | Jemal Nurhisen Mohammed | Mekelle University |  |
 | Hesam Mousavi | University of Inland Norway | [0000-0003-2615-756X](https://orcid.org/0000-0003-2615-756X) |
 | Mukani Moyo | International Potato Center | [0000-0001-5658-2669](https://orcid.org/0000-0001-5658-2669) |
+| Andrew Mtonga | Department of Agricultural Research Services | [0000-0003-2190-7229](https://orcid.org/0000-0003-2190-7229) |
 | Kiddo Julius Mtunda | Tanzania Agricultural Research Institute |  |
+| Immaculate Mugisa | National Agricultural Research Organisation |  |
 | James Mugo | International Potato Center | [0000-0002-1653-2947](https://orcid.org/0000-0002-1653-2947) |
 | Nicholas Muhumuza | National Crop Resources Research Institute |  |
 | Clare M Mukankusi | International Center for Tropical Agriculture | [0000-0001-7837-4545](https://orcid.org/0000-0001-7837-4545) |
 | Kalkidan Ayele Mulatu | International Center for Tropical Agriculture | [0009-0002-4898-3205](https://orcid.org/0009-0002-4898-3205) |
 | Anna Müller | Bioversity International |  |
+| Bertrand Muller | Centre de coopération internationale en recherche agronomique pour le développement; Centre National de la Recherche Appliquée au Développement Rural |  |
 | Martin Munga | International Maize and Wheat Improvement Center |  |
+| Dean Muungani | International Institute of Tropical Agriculture |  |
+| Shukran Mwamwala | Nelson Mandela African Institution of Science and Technology |  |
+| Asimbuyu Mwangala | Zambia Agriculture Research Institute |  |
 | Jamlick Mwathi | Bayer Crop Science |  |
+| Emmanuel Mwenda | Tanzania Agricultural Research Institute |  |
+| Sognigbé N'Danikou | World Vegetable Center | [0000-0002-4163-8567](https://orcid.org/0000-0002-4163-8567) |
 | Mabel Nabateregga | University of Inland Norway | [0000-0002-6731-152X](https://orcid.org/0000-0002-6731-152X) |
 | Ganga Rao V. P. R. Nadigatla | International Maize and Wheat Improvement Center |  |
 | Mariam Nakitto | International Potato Center | [0000-0002-4140-7216](https://orcid.org/0000-0002-4140-7216) |
 | Sam Namanda | International Potato Center | [0000-0001-7822-0626](https://orcid.org/0000-0001-7822-0626) |
 | Ann Ritah Nanyonjo | National Crop Resources Research Institute | [0000-0003-1713-4390](https://orcid.org/0000-0003-1713-4390) |
-| Sognigbé N'Danikou | World Vegetable Center | [0000-0002-4163-8567](https://orcid.org/0000-0002-4163-8567) |
 | Michael Ndegwa | International Maize and Wheat Improvement Center | [0000-0001-6751-8259](https://orcid.org/0000-0001-6751-8259) |
+| Victoria Ndeke | Zambia Agriculture Research Institute |  |
 | Athanase Nduwumuremyi | Rwanda Agriculture and Animal Resources Development Board |  |
 | Magne Neby | University of Inland Norway | [0000-0003-2098-7650](https://orcid.org/0000-0003-2098-7650) |
 | Jonathan Craig Newby | International Center for Tropical Agriculture | [0000-0001-8088-5491](https://orcid.org/0000-0001-8088-5491) |
+| Bogale Nigir | Bioversity International |  |
+| Josephine Nishimwe | One Acre Fund |  |
 | An Notenbaert | International Center for Tropical Agriculture | [0000-0002-6266-2240](https://orcid.org/0000-0002-6266-2240) |
 | Jean Claude Nshimiyimana | International Potato Center | [0000-0002-1065-8493](https://orcid.org/0000-0002-1065-8493) |
+| McDonald Nundwe | International Institute of Tropical Agriculture |  |
 | Ephraim Nuwamanya | Makerere University | [0000-0001-8925-0628](https://orcid.org/0000-0001-8925-0628) |
 | Shadrack Otieno Nyawade | International Potato Center | [0000-0003-4113-3400](https://orcid.org/0000-0003-4113-3400) |
 | Hyacinthe Nyirahabimana | Wageningen University & Research | [0000-0001-7430-0223](https://orcid.org/0000-0001-7430-0223) |
+| Esnart Nyirenda-Yohane | Department of Agricultural Research Services | [0000-0003-0605-271X](https://orcid.org/0000-0003-0605-271X) |
+| Chrispus Oduori | Kenya Agricultural and Livestock Research Organization |  |
 | Christopher Ochieng Ojiewo | International Maize and Wheat Improvement Center | [0000-0002-2885-9381](https://orcid.org/0000-0002-2885-9381) |
 | Olamide Olaosebikan | International Institute of Tropical Agriculture | [0000-0003-1470-1150](https://orcid.org/0000-0003-1470-1150) |
 | Patrick Obia Ongom | International Institute of Tropical Agriculture | [0000-0002-5303-3602](https://orcid.org/0000-0002-5303-3602) |
 | Samuel Onwuka | National Root Crops Research Institute |  |
+| Kenneth Opare-Obuobi | CSIR-Savanna Agricultural Research Institute |  |
 | Laura Orozco | One Acre Fund |  |
 | Florence Osaru | National Agricultural Research Organisation |  |
 | Paul Osia | National Agricultural Research Organisation |  |
 | Richard Oteng-Frimpong | Savanna Agricultural Research Institute | [0000-0001-6083-1461](https://orcid.org/0000-0001-6083-1461) |
 | Colette Ouidyam Ouedraogo | World Vegetable Center | [0000-0002-1997-3684](https://orcid.org/0000-0002-1997-3684) |
+| Lacine Ouedraogo | Institut de l'Environnement et de Recherches Agricoles |  |
 | Evans Ochieng Ouma | Maseno University |  |
 | Alfred Ozimati | National Crop Resources Research Institute; Makerere University | [0000-0003-0503-8107](https://orcid.org/0000-0003-0503-8107) |
 | Ambica Paliwal | International Livestock Research Institute | [0000-0003-3207-5042](https://orcid.org/0000-0003-3207-5042) |
+| Sanjay Patil | BAIF Development Research Foundation |  |
 | Mainor Pavón | Programa de Reconstrucción Rural | [0000-0002-4811-3472](https://orcid.org/0000-0002-4811-3472) |
 | Mario Enrico Pè | Scuola Superiore Sant'Anna |  |
 | Ammaly Phengvilaysouk | National Agriculture and Forestry Research Institute |  |
 | Joshua Philp | International Center for Tropical Agriculture | [0000-0002-5839-540X](https://orcid.org/0000-0002-5839-540X) |
+| Leandre Poda | Institut de l'Environnement et de Recherches Agricoles |  |
 | Peter Quandahor | Savanna Agricultural Research Institute |  |
+| Tendro Fenitra Rabarison | Centre de coopération internationale en recherche agronomique pour le développement |  |
 | Ismail Rabbi | International Institute of Tropical Agriculture | [0000-0001-9966-2941](https://orcid.org/0000-0001-9966-2941) |
+| Joël Rakotomalala | Centre National de la Recherche Appliquée au Développement Rural; Université de Vakinankaratra |  |
 | Jai C. Rana | Bioversity International | [0009-0004-4603-5732](https://orcid.org/0009-0004-4603-5732) |
+| Andry Rasamimanana | Conseil, Expérimentation et Formation en Fruits et Légumes |  |
 | Abhishek Rathore | International Maize and Wheat Improvement Center | [0000-0001-6887-4095](https://orcid.org/0000-0001-6887-4095) |
+| Amritbir Riar | Research Institute of Organic Agriculture | [0000-0002-7809-1681](https://orcid.org/0000-0002-7809-1681) |
 | Juan Carlos Rosas | Zamorano Pan-American Agricultural School | [0000-0003-4396-702X](https://orcid.org/0000-0003-4396-702X) |
+| Armel Rouamba | Institut de l'Environnement et de Recherches Agricoles |  |
 | Jean Claude Rubyogo | International Center for Tropical Agriculture | [0000-0002-6966-0790](https://orcid.org/0000-0002-6966-0790) |
 | Placide Rukundo | International Potato Center | [0000-0001-8720-9963](https://orcid.org/0000-0001-8720-9963) |
 | Abdou Mouizz B. Salaou | University of Abomey-Calavi | [0009-0003-2379-6646](https://orcid.org/0009-0003-2379-6646) |
 | Mirjam Schaap | Wageningen University & Research | [0009-0008-3407-9112](https://orcid.org/0009-0008-3407-9112) |
+| Joseph Pascal Sene | Institut Sénégalais de Recherches Agricoles |  |
 | Abdul Shango | World Vegetable Center | [0000-0002-0233-8385](https://orcid.org/0000-0002-0233-8385) |
+| Deepak Sharma | Indira Gandhi Krishi Vishwavidyalaya | [0000-0002-9456-4805](https://orcid.org/0000-0002-9456-4805) |
 | Kalpana Sharma | International Potato Center | [0000-0002-4104-8671](https://orcid.org/0000-0002-4104-8671) |
 | Neeraj Sharma | International Potato Center | [0000-0001-6352-1020](https://orcid.org/0000-0001-6352-1020) |
 | Nestory Shida | Tanzania Agricultural Research Institute |  |
 | Milindi Sibomana | One Acre Fund |  |
 | Amadou Sidibe | Institut d’Economie Rurale |  |
 | Mouritala Sikirou | International Institute of Tropical Agriculture | [0000-0002-5164-6456](https://orcid.org/0000-0002-5164-6456) |
+| Lal Singh | Himalayan Research Group |  |
 | S.S. Singh | ICAR-Indian Institute of Wheat and Barley Research |  |
+| Satyapal Singh | Indira Gandhi Krishi Vishwavidyalaya | [0000-0001-5396-9219](https://orcid.org/0000-0001-5396-9219) |
+| Willard Sinkala | International Maize and Wheat Improvement Center |  |
 | Lubasi Sinyinda | Zambia Agriculture Research Institute |  |
 | Silvère Fernand Sohindji | University of Abomey-Calavi | [0000-0002-2902-1433](https://orcid.org/0000-0002-2902-1433) |
 | Ishwar S. Solanki | ICAR-Indian Agricultural Research Institute |  |
 | Svein Øivind Solberg | University of Inland Norway | [0000-0002-4491-4483](https://orcid.org/0000-0002-4491-4483) |
 | Reuben Ssali | International Potato Center | [0000-0002-8143-6564](https://orcid.org/0000-0002-8143-6564) |
+| Wilber Ssekandi | National Agricultural Research Organisation |  |
 | Jonathan Steinke | Bioversity International | [0000-0001-5742-702X](https://orcid.org/0000-0001-5742-702X) |
 | Jose Gabriel Suchini | Centro Agronómico Tropical de Investigación y Enseñanza |  |
 | Luis Alejandro Taborda Andrade | International Center for Tropical Agriculture | [0000-0001-7424-839X](https://orcid.org/0000-0001-7424-839X) |
+| César Tapia | Instituto Nacional de Investigaciones Agropecuarias | [0000-0002-9844-4595](https://orcid.org/0000-0002-9844-4595) |
 | Dèdéou Apocalypse Tchokponhoue | University of Abomey-Calavi | [0000-0002-1285-245X](https://orcid.org/0000-0002-1285-245X) |
 | Béla Teeken | International Institute of Tropical Agriculture | [0000-0002-3150-1532](https://orcid.org/0000-0002-3150-1532) |
+| Maria Eugenia Tenemaza-Chimbo | Universidad de Cuenca |  |
 | Theophilus Kwabla Tengey | Savanna Agricultural Research Institute | [0000-0003-2822-878X](https://orcid.org/0000-0003-2822-878X) |
+| Doris A Tixe | Instituto Nacional de Investigaciones Agropecuarias |  |
 | Lucile Toniutti | Centre de coopération internationale en recherche agronomique pour le développement |  |
 | Coline Tourreille | Centre de coopération internationale en recherche agronomique pour le développement; Norwegian University of Life Sciences |  |
+| Sy Appolinaire Traore | Institut de l'Environnement et de Recherches Agricoles |  |
 | Hale Ann Tufan | Cornell University | [0000-0002-5323-4244](https://orcid.org/0000-0002-5323-4244) |
 | Elysé Tuyishime | One Acre Fund |  |
 | Jacob Ulzen | University of Ghana | [0000-0001-7378-1002](https://orcid.org/0000-0001-7378-1002) |
-| Muhammad Lawan Umar | Institute for Agricultural Research |  |
-| Bertrand Muller | Centre de coopération internationale en recherche agronomique pour le développement; Centre National de la Recherche Appliquée au Développement Rural |  |
-| Tendro Fenitra Rabarison | Centre de coopération internationale en recherche agronomique pour le développement |  |
-| Joël Rakotomalala | Centre National de la Recherche Appliquée au Développement Rural; Université de Vakinankaratra |  |
-| Andry Rasamimanana | Conseil, Expérimentation et Formation en Fruits et Légumes |  |
+| Lucky Regis Usenga | One Acre Fund |  |
+| Viswadev V S | BAIF Development Research Foundation | [0009-0004-9010-7297](https://orcid.org/0009-0004-9010-7297) |
+| José Luis Vaca Muñoz | Instituto Nacional de Investigaciones Agropecuarias |  |
 | Joost van Heerwaarden | Wageningen University & Research | [0000-0002-4959-3914](https://orcid.org/0000-0002-4959-3914) |
 | Thierry Van Kin Tran | Centre de coopération internationale en recherche agronomique pour le développement | [0000-0002-9557-3340](https://orcid.org/0000-0002-9557-3340) |
 | Maarten van Zonneveld | International Potato Center | [0000-0002-7875-4756](https://orcid.org/0000-0002-7875-4756) |
@@ -507,8 +605,11 @@ This work was supported by the Gates Foundation through 1000FARMS (INV-031561), 
 | Simone Vongkhamho | National Agriculture and Forestry Research Institute |  |
 | Rachel C. Voss | International Maize and Wheat Improvement Center | [0000-0002-0890-830X](https://orcid.org/0000-0002-0890-830X) |
 | Enoch Wembabazi | National Crop Resources Research Institute | [0000-0003-4968-7483](https://orcid.org/0000-0003-4968-7483) |
+| Ola T Westengen | Norwegian University of Life Sciences | [0000-0001-6481-5178](https://orcid.org/0000-0001-6481-5178) |
+| Abdoul-Madjidou Yacoubou | University of Parakou |  |
 | Benard Yada | National Agricultural Research Organisation | [0000-0002-3853-4724](https://orcid.org/0000-0002-3853-4724) |
 | Rashmi Yadav | ICAR-National Bureau of Plant Genetic Resources |  |
+| Muhammad Ahmad Yahaya | Institute for Agricultural Research |  |
 | Stephen Yeboah | CSIR-Crops Research Institute |  |
 | Mary Yeye | Institute for Agricultural Research |  |
 | Brayden Youngberg | Bioversity International | [0009-0008-0103-0208](https://orcid.org/0009-0008-0103-0208) |

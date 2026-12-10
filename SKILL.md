@@ -43,9 +43,10 @@ Every file follows release schema v3.0.
 
 - `metadata` describes the trial, its producer, contributors, crop, participants, genotypes, funders and every variable, with harmonised question ids, Crop Ontology terms, value types and units.
 - `site_data` has one row per site (the farm or household that grew a package of three genotypes), with coordinates rounded to two decimals, administrative units where recorded (`adm1` to `adm5` as defined for the country in `metadata.admin_levels`, then `location` for the village) and the participant-level answers, with one English spelling per categorical answer.
-- `plot_data` is the long table of observations, one row per site, plot, collection moment and trait. `value` is stored as text and read according to `value_type` (rank, numeric, date, categorical, multiple or vs_local). Rankings are positions within the site, 1 is best. `moment_days` is the planned day of the collection moment, the same for every site, and `moment_date` is the date it took place at that site, null when not recorded. Use `moment_date` to link observations to weather. Measured values carry `value_standard` and `unit_standard`, the value in one unit per trait across trials. Use these, not `value`, when you combine measurements across trials.
+- `plot_data` is the long table of observations, one row per site, plot, collection moment and trait. `value` is stored as text and read according to `value_type` (rank, numeric, date, categorical or multiple). Rankings are positions within the site, 1 is best. The comparison of a plot with the farmer's own variety (traits ending in `_vs_local`) is a pair of rank rows for the plot, one for its genotype and one for the genotype `Farmer variety`, ranked 1 and 2, or 1 and 1 when the farmer said they were the same. `moment_days` is the planned day of the collection moment, the same for every site, and `moment_date` is the date it took place at that site, null when not recorded. Use `moment_date` to link observations to weather. Measured values carry `value_standard` and `unit_standard`, the value in one unit per trait across trials. Use these, not `value`, when you combine measurements across trials.
+- `genotype_data`, in a few files, holds measurements made on the genotypes outside the trial design, such as laboratory assays. `submission_data`, in a few files, gives for each site and form a pseudonymous code of the submitting account and the day of submission, for modelling enumerator effects.
 
-Site and plot rows link through `site_id`. Files with `pvs` in the name are researcher-managed companion trials. A tricot trial lists them in `metadata.companions`, they point back through `metadata.companion_of`, and the two join on `genotype_name`. Filter `datasets.csv` on `management` to keep only the farmer-managed tricot trials.
+Site and plot rows link through `site_id`. Researcher-managed companion trials (PVS mother trials of India) sit in `companion/`, with their own index `companion/datasets.csv`. `companion/links.csv` pairs each companion trial with the tricot trials it relates to, and the two join on `genotype_name`. Filter `datasets.csv` on `management` to keep only the farmer-managed tricot trials, since the Madagascar rice trial in `data/` is researcher-managed.
 
 ## Load and model the rankings in R
 
@@ -59,7 +60,8 @@ idx = read.csv(paste0(base, "datasets.csv"))
 dat = fromJSON(paste0(base, idx$path[idx$trial_id == "88f82a3f073e"]))
 
 R = dat$plot_data
-R = R[R$value_type == "rank", ]
+# comparisons with the farmer variety are pairs within a plot; rank them apart, with id paste(site_id, plot)
+R = R[R$value_type == "rank" & !grepl("_vs_local$", R$trait), ]
 # trait is the standard name; trait_original keeps apart two questions on the same trait
 R$traitmoment = paste(R$collection_moment, R$trait, R$trait_original, sep = " - ")
 
@@ -93,7 +95,7 @@ sites = get("sites")
 # rankings from women farmers in every maize trial
 ids = idx$trial_id[idx$crop_name == "maize"]
 women = sites$site_id[sites$trial_id %in% ids & sites$farmer_gender %in% "woman"]
-R = plots[plots$value_type == "rank" & plots$site_id %in% women, ]
+R = plots[plots$value_type == "rank" & !grepl("_vs_local$", plots$trait) & plots$site_id %in% women, ]
 ```
 
 ## Load and model the rankings in Python
@@ -112,7 +114,8 @@ path = idx.loc[idx["trial_id"] == "88f82a3f073e", "path"].iloc[0]
 dat = json.load(urllib.request.urlopen(base + path))
 
 R = pd.DataFrame(dat["plot_data"])
-R = R[R["value_type"] == "rank"].copy()
+# comparisons with the farmer variety are pairs within a plot; rank them apart, with id site_id + plot
+R = R[(R["value_type"] == "rank") & ~R["trait"].str.endswith("_vs_local")].copy()
 R["traitmoment"] = R["collection_moment"] + " - " + R["trait"] + " - " + R["trait_original"].astype(str)
 
 R = {k: rank_tricot2(x, items="genotype_name", input="value", id="site_id")
@@ -129,9 +132,10 @@ For linking trials with climate, soil or other environmental data, and for the t
 ## Caveats to state
 
 - Coordinates in `site_data` are rounded to two decimals to protect participants, so a point lies within about 800 m of the recorded one. They are fine for climate and soil data, not for field-level analysis.
-- A companion link may name a file that is not in the release yet. Check the `path` column of `datasets.csv` before fetching it.
+- Fetch companion files through the `path` column of `companion/datasets.csv`, never through a name you compose.
+- ClimMob forms have no conditional questions, so a farmer whose plot was lost still ranked it. A lost plot the farmer ranked worst or best keeps its rank, flagged `lost_plot_ranked_worst` or `lost_plot_ranked_best`. Where the form imposed the middle rank, that rank was removed and the two other plots stay as a pair flagged `pairwise_after_lost_plot`. Say how you treated these flags.
 - Traits, site variables and collection moments have one standard name per concept across trials, so the same `trait` can be combined across trials. `trait_original` keeps the question code of the trial and `metadata$variables$original_name` the earlier name of a site variable. A rank trait and a measured trait can share a concept, for example `plant_height_rank` and `plant_height`. Filter on `value_type` as well as on `trait`.
-- `yield_plot` is the weight harvested from the plot and `yield` the yield per area in kg/ha. A `yield` flagged `derived` was computed from the plot weight and the plot area. One that also has `plot_area_assumed` rests on the protocol plot size, not on a reported one. Say so when you report such yields, or drop them. The `flag` column can hold several flags separated by `;`. Technicians collected the measured yield and farmers gave the rankings, as `metadata.variables[].observer` records. In the TARI groundnut trials of Tanzania a zero weight on a lost plot carries `plot_failed`, a yield below 100 kg/ha carries `very_low_yield` for review, and `submissions_differ` marks a plot weight submitted twice with different values.
+- `yield_plot` is the weight harvested from the plot and `yield` the yield per area in kg/ha. A `yield` flagged `derived` was computed from the plot weight and the plot area. One that also has `plot_area_assumed` rests on the protocol plot size, not on a reported one. Say so when you report such yields, or drop them. The `flag` column can hold several flags separated by `;`. Technicians collected the measured yield and farmers gave the rankings, as `metadata.variables[].observer` records. A zero plot weight is read as not recorded and is not in the data. In the TARI groundnut trials of Tanzania a yield below 100 kg/ha carries `very_low_yield` for review, `submissions_differ` marks a plot weight submitted twice with different values, and `rank_opposite_to_weight` a yield ranking that runs against the weights.
 - A trial with fewer than 15 sites (`n_sites` in `datasets.csv`) cannot rank its varieties on its own. Pool it with trials of the same crop and programme that share varieties, or report it as descriptive, and say which you did.
 - The same collection moment has different labels across trials. Use `standard_moment` in `metadata$study$collection_moments` to compare stages across trials.
 - Some fields are still being harmonized across partners. When a field is missing or uses another name, say so rather than guessing.
