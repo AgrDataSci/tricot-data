@@ -11,6 +11,7 @@ Read SKILL.md before answering, and start every question from datasets.csv. The 
 - [SKILL.md](https://raw.githubusercontent.com/AgrDataSci/tricot-data/main/SKILL.md): how to find, load and cite the trial data
 - [AGENTS.md](https://raw.githubusercontent.com/AgrDataSci/tricot-data/main/AGENTS.md): short instructions for AI agents
 - [datasets.csv](https://raw.githubusercontent.com/AgrDataSci/tricot-data/main/datasets.csv): one row per trial, the index of the data
+- [companion/datasets.csv](https://raw.githubusercontent.com/AgrDataSci/tricot-data/main/companion/datasets.csv): researcher-managed companion trials, with companion/links.csv linking them to the tricot trials
 - [metadata/data-dictionary.csv](https://raw.githubusercontent.com/AgrDataSci/tricot-data/main/metadata/data-dictionary.csv): definition of every field
 - [metadata/tricot-trial.schema.json](https://raw.githubusercontent.com/AgrDataSci/tricot-data/main/metadata/tricot-trial.schema.json): JSON Schema of a trial file
 - [README.md](https://raw.githubusercontent.com/AgrDataSci/tricot-data/main/README.md): overview, structure and citation

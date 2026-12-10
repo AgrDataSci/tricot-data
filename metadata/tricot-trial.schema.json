@@ -33,6 +33,13 @@
       "items": {
         "$ref": "#/$defs/genotype_row"
       }
+    },
+    "submission_data": {
+      "type": "array",
+      "description": "Optional. One row per site and form with the code of the account that submitted the form and the day it was submitted (decision 59). Present where the raw record holds either.",
+      "items": {
+        "$ref": "#/$defs/submission"
+      }
     }
   },
   "$defs": {
@@ -76,7 +83,7 @@
         "null"
       ],
       "description": "One or more flags separated by semicolons",
-      "pattern": "^(derived|direction_inverted|unit_unclear|implausible_yield_per_area|outside_plausible_range|outlier_vs_trial_median|plot_failed|mean_of_replicates|plot_area_assumed|unit_assumed|submissions_differ|very_low_yield)(;(derived|direction_inverted|unit_unclear|implausible_yield_per_area|outside_plausible_range|outlier_vs_trial_median|plot_failed|mean_of_replicates|plot_area_assumed|unit_assumed|submissions_differ|very_low_yield))*$"
+      "pattern": "^(derived|direction_inverted|unit_unclear|implausible_yield_per_area|outside_plausible_range|outlier_vs_trial_median|mean_of_replicates|plot_area_assumed|unit_assumed|submissions_differ|very_low_yield|plot_failed|pairwise_after_lost_plot|lost_plot_ranked_worst|lost_plot_ranked_best|rank_opposite_to_weight|reversal_in_yield_question|reversal_in_whole_form|reversal_unresolved)(;(derived|direction_inverted|unit_unclear|implausible_yield_per_area|outside_plausible_range|outlier_vs_trial_median|mean_of_replicates|plot_area_assumed|unit_assumed|submissions_differ|very_low_yield|plot_failed|pairwise_after_lost_plot|lost_plot_ranked_worst|lost_plot_ranked_best|rank_opposite_to_weight|reversal_in_yield_question|reversal_in_whole_form|reversal_unresolved))*$"
     },
     "metadata": {
       "type": "object",
@@ -451,55 +458,6 @@
             "$ref": "#/$defs/variable"
           }
         },
-        "companions": {
-          "type": "array",
-          "description": "tricot trials only. Researcher-managed trials with data on genotypes of this trial.",
-          "items": {
-            "type": "object",
-            "required": [
-              "trial_id",
-              "trial_code",
-              "file",
-              "type",
-              "link"
-            ],
-            "additionalProperties": false,
-            "properties": {
-              "trial_id": {
-                "$ref": "#/$defs/trial_id"
-              },
-              "trial_code": {
-                "type": "string"
-              },
-              "file": {
-                "type": "string",
-                "pattern": "^[a-z]+/[a-z]+-(pvs|station)-[A-Z]{3}-([0-9a-f]{12}|[0-9a-f]{11}v)\\.json$"
-              },
-              "type": {
-                "type": "string"
-              },
-              "link": {
-                "type": "string"
-              },
-              "shared_genotypes": {
-                "type": [
-                  "integer",
-                  "null"
-                ],
-                "minimum": 0
-              },
-              "shared_genotype_names": {
-                "type": [
-                  "array",
-                  "null"
-                ],
-                "items": {
-                  "type": "string"
-                }
-              }
-            }
-          }
-        },
         "companion_of": {
           "type": "array",
           "description": "Researcher-managed trials only. The tricot trials this file relates to.",
@@ -759,7 +717,8 @@
           "enum": [
             "site",
             "plot",
-            "genotype"
+            "genotype",
+            "submission"
           ]
         },
         "variable_name": {
@@ -1042,7 +1001,7 @@
             "null"
           ],
           "pattern": "^[a-z]+$",
-          "description": "Trials with more than one crop only. Crop key of the observation, for example sorghum or commonbean. Null for an observation of the intercrop or of unresolved scope."
+          "description": "Crop key of every observation, including single-crop trials. Null for a joint intercrop observation or unresolved scope."
         },
         "observation_scope": {
           "enum": [
@@ -1052,7 +1011,8 @@
           ],
           "description": "Trials with more than one crop only. Whether the observation is about one crop, about the intercrop, or not resolved from the question."
         }
-      }
+      },
+      "description": "One row per site, plot, genotype, collection moment and trait. A comparison with the farmer's own variety (trait ending in _vs_local) has two rows for the plot, one for its variety and one for the genotype Farmer variety (decision 61)."
     },
     "genotype_row": {
       "type": "object",
@@ -1070,6 +1030,14 @@
       ],
       "additionalProperties": false,
       "properties": {
+        "crop": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "pattern": "^[a-z]+$",
+          "description": "Crop key of the genotype observation, repeated even when fixed throughout the trial. Explicit source assignments are preserved."
+        },
         "genotype_name": {
           "type": "string"
         },
@@ -1119,6 +1087,45 @@
             "null"
           ],
           "description": "Measured values only: the standard unit of the trait (config/standard-names/units.csv)"
+        }
+      }
+    },
+    "submission": {
+      "type": "object",
+      "required": [
+        "site_id",
+        "collection_moment",
+        "submitter_code",
+        "submission_date"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "site_id": {
+          "type": "string",
+          "pattern": "^([0-9a-f]{12}|[0-9a-f]{11}v)-.+$"
+        },
+        "collection_moment": {
+          "type": "string",
+          "description": "Label of the form. A value of plot_data.collection_moment, or Registration and Socio-economic for the forms that hold site data only"
+        },
+        "submitter_code": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "pattern": "^E[0-9]{2,}$",
+          "description": "Code of the account that submitted the form, stable within the trial. The account is the person who entered the data, who may not be the person who visited the farm. Never an account name, a device identifier or a hash of them. Null where the raw record has no account"
+        },
+        "submission_date": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/date"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "description": "Day the form was submitted"
         }
       }
     }

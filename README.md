@@ -23,21 +23,23 @@ The map below shows the trial sites that are currently available for public use,
 
 [`datasets.csv`](datasets.csv) is the finding aid. It lists every trial, one row each, with trial id, crop, taxon, country, data producer, start and end dates, type, management, objective, participants, sites, genotypes, collection moments, ranked traits, the `path` to fetch, file size and license. Start there, filter, then open only the files you need through their `path`. Never compose a file name yourself.
 
-The current release holds 511 trials and 84,636 sites across 41 crops in 20 countries, from 20 data producers. Of these, 468 are farmer-managed tricot trials, 7 are consumer tests (4 of boiled sweetpotato in Ghana and Uganda, 3 of cassava eba in Nigeria and Cameroon), 1 is a video-based product concept test, 34 are researcher-managed mother trials of participatory varietal selection in India, linked to the tricot trials on the same genotypes, and 1 is a researcher-managed multi-environment trial of upland rice in farmers' fields of Madagascar. The release covers the 64 trials of the first release and adds trials from India, Ethiopia, Central America, Ghana, Nigeria, Laos, Tanzania, Kenya, Uganda, Mozambique, Colombia, Cameroon, Guadeloupe and Madagascar, all in the harmonised format described below.
+The current release holds 522 trials and 87,840 sites across 46 crops in 20 countries, from 21 data producers, in `data/`. Of these, 511 are farmer-managed tricot trials, 9 are consumer tests (4 of boiled sweetpotato in Ghana and Uganda, 3 of cassava eba in Nigeria and Cameroon, 1 of potato and 1 of cassava ugali in Rwanda), 1 is a video-based product concept test and 1 is a researcher-managed multi-environment trial of upland rice in farmers' fields of Madagascar. India holds 116 of the trials, 24,386 sites, and the World Vegetable Center 24 trials in Benin, Mali and Tanzania. `companion/` adds 34 researcher-managed mother trials of participatory varietal selection in India, 500 sites, linked to the tricot trials on the same genotypes. The release covers the 64 trials of the first release and adds trials from India, Ethiopia, Central America, Ghana, Nigeria, Laos, Tanzania, Kenya, Uganda, Mozambique, Colombia, Cameroon, Guadeloupe and Madagascar, all in the harmonised format described below.
 
 ## Data structure
 
-Each trial is one JSON file at `data/<crop>/<crop>-<iso3>-<trial_id>.json`, for example `data/potato/potato-NGA-88f82a3f073e.json`. The trial id is the only identity of a trial. Trials run on ClimMob keep their ClimMob project id, and older trials from partner files have an id that ends in `v`. Crop and country in the name make a folder easy to scan, and `pvs` in the name marks researcher-managed companion data. Every file follows release schema v3.0 and has three parts.
+Each trial is one JSON file at `data/<crop>/<crop>-<iso3>-<trial_id>.json`, for example `data/potato/potato-NGA-88f82a3f073e.json`. The trial id is the only identity of a trial. Trials run on ClimMob keep their ClimMob project id, and older trials from partner files have an id that ends in `v`. Crop and country in the name make a folder easy to scan. `data/` holds tricot trials only, and researcher-managed companion trials sit in `companion/<kind>/<crop>/<crop>-<kind>-<iso3>-<trial_id>.json`. Every file follows release schema v3.0 and has three main parts, and two optional ones.
 
 - **metadata** describes the trial, its producer, contributors, crop, participants, genotypes, funders and every variable in the file.
 - **site_data** has one row per site, the farm or household where a package of three genotypes was grown, with coordinates rounded to two decimals, administrative units as defined for the country (`adm1` to `adm5`, then `location` for the village) where recorded, planting dates and participant-level answers. Categorical answers have one spelling across trials, in English.
-- **plot_data** is the long table of observations, one row per site, plot, collection moment and trait. Values are stored as text and read according to `value_type` (rank, numeric, date, categorical, multiple, or vs_local for the comparison with the farmer's own variety), with the `unit` where one applies. Measured values also carry `value_standard` and `unit_standard`, the same value in one unit per trait across trials (kg, kg/ha, cm). `moment_days` is the planned day of the collection moment and `moment_date` is the date it took place at the site, where recorded.
+- **plot_data** is the long table of observations, one row per site, plot, collection moment and trait. Values are stored as text and read according to `value_type` (rank, numeric, date, categorical or multiple), with the `unit` where one applies. Where a trial compared each plot with the farmer's own variety, the answer is a pair of rank rows for the plot, one for its genotype and one for the genotype `Farmer variety` (role `farmer check`), ranked 1 and 2, or 1 and 1 when the farmer said they were the same. Measured values also carry `value_standard` and `unit_standard`, the same value in one unit per trait across trials (kg, kg/ha, cm). `moment_days` is the planned day of the collection moment and `moment_date` is the date it took place at the site, where recorded.
+- **genotype_data**, in the files that have it, holds measurements on the genotypes made outside the trial design, such as laboratory assays of the product, one row per genotype, trait and replicate.
+- **submission_data**, in the files that have it, gives for each site and form a pseudonymous code of the account that submitted it (`E01`, `E02`, stable within the trial) and the day it was submitted. It lets an analyst account for the enumerator without any identity leaving ClimMob.
 
 The files hold observations only. Model results such as Plackett-Luce estimates are not part of the release; fit them from the rankings in `plot_data` (see `SKILL.md`).
 
 **Coordinates.** Site coordinates are rounded to two decimals, which places the published point within about 800 m of the recorded one. `metadata.location_privacy` states the method and the radius. This protects participants and keeps the points fit for climate and soil data.
 
-**Companion data.** A tricot trial lists in `metadata.companions` the researcher-managed files with data on its genotypes, and those files point back through `metadata.companion_of`. The `file` in a link is relative to `data/`. Five groundnut trials from Tanzania link to on-station files that are not part of this release yet.
+**Companion data.** Researcher-managed trials on the same genotypes sit in `companion/`, with their own index, `companion/datasets.csv`. `companion/links.csv` has one row per pair of a tricot trial and a companion trial, with the shared genotypes, villages and seasons, and `companion/genotype-links.csv` one row per shared genotype name. Companion files point to their tricot trials through `metadata.companion_of`, and tricot files carry no companion list, so `n_companions` in `datasets.csv` comes from `links.csv`. The 34 companions in this release are the PVS mother trials of India.
 
 Site and plot rows link through `site_id`. `metadata.variables` lists every column of `site_data` and `plot_data` with its description, harmonised question id, Crop Ontology term, value type and unit. Rankings are the position of each genotype within its site, where 1 is best. Traits, site variables and collection moments have one standard name per concept across trials, after the review by Robert J. Hijmans. `trait_original` keeps the question code of the trial, `metadata.variables[].original_name` the name of a site variable before the standard name, and `standard_moment` in `metadata.study.collection_moments` gives the stage of each moment.
 
@@ -47,11 +49,13 @@ Site and plot rows link through `site_id`. `metadata.variables` lists every colu
 
 **Top-three ranks.** The upland rice trial of Madagascar (`6f43f975e46v`) is not a tricot trial. Each farmer saw all the varieties of the field, 4 to 21, and chose the three most preferred for each criterion. Every other variety present has rank 4, a tie that orders none of them, as `metadata.study.consistency_warning` says. Treat these ranks as top-three choices with a tied remainder, not as complete orders of three. Rank rows carry the variety code in `plot`, because a rank refers to the variety in the field and not to one plot. The file also holds measured yield and phenology per plot, and the parentage of every variety in `metadata.genotypes`.
 
-**Small trials.** 16 farmer-managed trials have fewer than 15 sites, 136 sites in all. A trial of that size cannot rank its varieties on its own. Treat it as a record of which varieties were tested where, or pool it with other trials of the same crop and programme that share varieties, as the ISSD trials of Ethiopia do. Seven of these trials, from the GEF project in India, share no variety with any other trial and are descriptive only. They stay in the release because they hold three crops (black gram, rice bean and small millets) and about 140 varieties that no other trial has. To leave small trials out, filter [`datasets.csv`](datasets.csv) on `n_sites`. The 22 mother trials of participatory varietal selection with fewer than 15 sites are small by design, since researchers run them on a few plots.
+**Small trials.** 17 farmer-managed trials have fewer than 15 sites, 146 sites in all. A trial of that size cannot rank its varieties on its own. Treat it as a record of which varieties were tested where, or pool it with other trials of the same crop and programme that share varieties, as the ISSD trials of Ethiopia do. Several of these trials, from the GEF project in India, share no variety with any other trial and are descriptive only. They stay in the release because they hold crops and varieties that few other trials have. To leave small trials out, filter [`datasets.csv`](datasets.csv) on `n_sites`. The 22 mother trials of participatory varietal selection with fewer than 15 sites are small by design, since researchers run them on a few plots.
 
 **Embargoed trials.** [`metadata/embargoed-trials.csv`](metadata/embargoed-trials.csv) registers trials whose producer holds the data until a paper is published. They have no file and no path yet, only the row that describes them, with the producer, the contributors and the condition of release. One trial is registered now, the 2025 sorghum and common bean intercrop trial of the Scuola Superiore Sant'Anna in western Kenya, 1,000 farms and 30 sorghum lines. It is counted in the data paper and its people are credited, and its file joins `data/` once the paper is out.
 
-**Yield.** `yield_plot` is the weight harvested from the plot and `yield` the yield per area in kg/ha. A `yield` with the flag `derived` was computed from the plot weight and the plot area. Where the trial reported no plot area, the area comes from the tricot protocol for the crop, and the yield also carries `plot_area_assumed`. Filter on that flag to keep only yields from reported or published plot areas. `site_data.plot_area_source` says where each plot area comes from. Technicians collected the measured yield and farmers gave the rankings, as `metadata.variables[].observer` records. In the TARI groundnut trials of Tanzania a zero weight on a lost plot carries `plot_failed`, a yield below 100 kg/ha carries `very_low_yield` for review, and `submissions_differ` marks a plot weight submitted twice with different values.
+**Yield.** `yield_plot` is the weight harvested from the plot and `yield` the yield per area in kg/ha. A `yield` with the flag `derived` was computed from the plot weight and the plot area. Where the trial reported no plot area, the area comes from the tricot protocol for the crop, and the yield also carries `plot_area_assumed`. Filter on that flag to keep only yields from reported or published plot areas. `site_data.plot_area_source` says where each plot area comes from. Technicians collected the measured yield and farmers gave the rankings, as `metadata.variables[].observer` records. A zero plot weight is read as not recorded and left out. In the TARI groundnut trials of Tanzania a yield below 100 kg/ha carries `very_low_yield` for review, `submissions_differ` marks a plot weight submitted twice with different values, and `rank_opposite_to_weight` a yield ranking that runs against the weights.
+
+**Lost plots.** ClimMob forms have no conditional questions, so a farmer whose plot was lost still ranked it, and the form filled the middle rank. A lost plot is read from the farmer's own answer. A lost plot the farmer ranked worst or best keeps its rank, flagged `lost_plot_ranked_worst` or `lost_plot_ranked_best`. Where the form imposed the middle rank, that rank is removed and the comparison of the two other plots stays as a pair flagged `pairwise_after_lost_plot`. Rankings are removed where all three plots were lost.
 
 ``` text
 ├── metadata
@@ -78,13 +82,12 @@ Site and plot rows link through `site_id`. `metadata.variables` lists every colu
 │   ├── participants (total, women, men, not_stated)
 │   ├── genotypes (genotype_name, role, release_year, crossing_year, origin, target_trait, remarks)
 │   ├── funder (funderName, funderIdentifier ROR, awardTitle, awardNumber)
-│   ├── companions                          tricot trials only, the companion files with data on its genotypes
 │   ├── companion_of                        companion data only, the tricot trials the file relates to
 │   ├── variables
-│   │   ├── level                           site or plot
+│   │   ├── level                           site, plot or genotype
 │   │   ├── variable_name, original_name, description
 │   │   ├── harmonised_id, ontology_id      harmonised question id and Crop Ontology term
-│   │   ├── value_type, unit, controlled_vocabulary
+│   │   ├── value_type, unit, controlled_vocabulary, observer
 ├── site_data                               one row per site
 │   ├── site_id                             trial id plus package number
 │   ├── trial_id, country_iso3, country, crop
@@ -100,6 +103,10 @@ Site and plot rows link through `site_id`. `metadata.variables` lists every colu
 │   ├── trait, trait_id, trait_original
 │   ├── value, value_type, unit, flag
 │   ├── value_standard, unit_standard       measured values only, the value in the standard unit of the trait
+├── genotype_data                           optional, measurements on the genotypes outside the trial design
+│   ├── genotype_name, replicate, sample, trait, trait_id, trait_original, value, value_type, unit, flag
+├── submission_data                         optional, one row per site and form
+│   ├── site_id, collection_moment, submitter_code, submission_date
 ```
 
 Every field is defined in [`metadata/data-dictionary.csv`](metadata/data-dictionary.csv), and [`metadata/tricot-trial.schema.json`](metadata/tricot-trial.schema.json) is the JSON Schema of a trial file, release schema v3.0.
@@ -107,7 +114,8 @@ Every field is defined in [`metadata/data-dictionary.csv`](metadata/data-diction
 ## Repository structure
 
 ``` text
-├── data/           Trial files, one folder per crop, one JSON per trial
+├── data/           tricot trial files, one folder per crop, one JSON per trial
+├── companion/      Researcher-managed companion trials, their index and the tables that link them to the tricot trials
 ├── docs/           Data paper for Scientific Data and the README maps
 ├── metadata/       Schema, data dictionary, project metadata and the register of embargoed trials
 ├── datasets.csv    Index of all trials, with the path to each file
@@ -124,7 +132,7 @@ This repository is the data layer of the [maniva](https://github.com/AgrDataSci/
 
 ## Using the ranking data
 
-To analyse rankings, read the file path from `datasets.csv`, keep the `plot_data` rows where `value_type` is `rank`, convert them to rankings with `gosset::rank_tricot2()`, and fit Plackett-Luce models.
+To analyse rankings, read the file path from `datasets.csv`, keep the `plot_data` rows where `value_type` is `rank` and the trait does not end in `_vs_local`, convert them to rankings with `gosset::rank_tricot2()`, and fit Plackett-Luce models.
 
 ``` r
 library("jsonlite")
@@ -153,7 +161,8 @@ head(site[, c("site_id", "country", "crop", "adm1", "adm2", "location",
 # trait is the standard name, the same across trials. trait_original is the
 # question code of the trial, and keeps apart two questions on the same trait.
 R = dat$plot_data
-R = R[R$value_type == "rank", ]
+# comparisons with the farmer variety are pairs within a plot; rank them apart, with id paste(site_id, plot)
+R = R[R$value_type == "rank" & !grepl("_vs_local$", R$trait), ]
 R$traitmoment = paste(R$collection_moment, R$trait, R$trait_original, sep = " - ")
 
 R = split(R, R$traitmoment)
