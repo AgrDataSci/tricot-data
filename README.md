@@ -11,7 +11,20 @@
 
 The [triadic comparison of technology options (tricot)](https://doi.org/10.1007/s13593-023-00937-1) is a citizen science approach for testing technology options in their target environments, which has been applied to on-farm testing of crop varieties. ‘Triadic’ refers to the sets of three technology options that are compared by each participant. In the approach, participants are invited to test an anonymous set of three technologies (out of a larger number, generally between 5 to 20) randomly assigned. Between 2011 and 2025 the tricot approach was applied in more than 25 countries across Africa, Asia, Europe and Latin America with more than 30 crops.
 
----
+## Use it
+
+You need no installation and no code.
+
+1. Copy the maniva link.
+   ```text
+   https://github.com/AgrDataSci/maniva
+   ```
+2. Paste it into Claude or ChatGPT, on the website or the phone app.
+3. Ask your question in your own words, for example "Which bean varieties did farmers in Tanzania prefer, and which traits drove their choice?"
+
+The assistant finds the trials, fits the ranking models on the farmers' answers, shows the code it ran and cites the data. To keep the answer to the trial data, paste this repository's link instead, `https://github.com/AgrDataSci/tricot-data`. The [glossary](https://github.com/AgrDataSci/maniva/blob/main/GLOSSARY.md) explains words such as trial file, ranking and Parquet.
+
+**AI assistants.** Read [`AGENTS.md`](AGENTS.md), then [`SKILL.md`](SKILL.md).
 
 ## Crops and sites currently covered by the dataset
 
@@ -19,9 +32,13 @@ The map below shows the trial sites that are currently available for public use,
 
 ![Trial sites currently in the release, by crop group](docs/trial-locations.png)
 
+---
+
+*The rest of this page is for people who work with the files and code directly.*
+
 ## Find a dataset
 
-[`datasets.csv`](datasets.csv) is the finding aid. It lists every trial, one row each, with trial id, crop, taxon, country, data producer, start and end dates, type, management, objective, participants, sites, genotypes, collection moments, ranked traits, the `path` to fetch, file size and license. Start there, filter, then open only the files you need through their `path`. Never compose a file name yourself.
+[`datasets.csv`](datasets.csv) is the finding aid. It lists every trial, one row each, with trial id, crop, taxon, country, data producer, start and end dates, type, management, objective, participants, sites, genotypes, collection moments, ranked traits, the `path` to fetch, file size and license. Start there, filter, then open only the files you need through their `path`.
 
 The current release holds 522 trials and 87,840 sites across 46 crops in 20 countries, from 21 data producers, in `data/`. Of these, 511 are farmer-managed tricot trials, 9 are consumer tests (4 of boiled sweetpotato in Ghana and Uganda, 3 of cassava eba in Nigeria and Cameroon, 1 of potato and 1 of cassava ugali in Rwanda), 1 is a video-based product concept test and 1 is a researcher-managed multi-environment trial of upland rice in farmers' fields of Madagascar. India holds 116 of the trials, 24,386 sites, and the World Vegetable Center 24 trials in Benin, Mali and Tanzania. `companion/` adds 34 researcher-managed mother trials of participatory varietal selection in India, 500 sites, linked to the tricot trials on the same genotypes. The release covers the 64 trials of the first release and adds trials from India, Ethiopia, Central America, Ghana, Nigeria, Laos, Tanzania, Kenya, Uganda, Mozambique, Colombia, Cameroon, Guadeloupe and Madagascar, all in the harmonised format described below.
 
@@ -130,7 +147,7 @@ Every field is defined in [`metadata/data-dictionary.csv`](metadata/data-diction
 
 ## Use with AI assistants
 
-This repository is the data layer of the [maniva](https://github.com/AgrDataSci/maniva), the AI-ready documentation for tricot. Share that link with an AI assistant to reach the data together with the published evidence, protocols and analytical approaches, or use [`SKILL.md`](SKILL.md) on its own.
+This repository is the data layer of [maniva](https://github.com/AgrDataSci/maniva), an open commons for agricultural research. Share that link with an AI assistant to reach the data together with the published evidence, protocols and analytical approaches, or use [`SKILL.md`](SKILL.md) on its own.
 
 ## Using the ranking data
 
