@@ -34,7 +34,7 @@ Your role is to help the user use the data, never to change them. Only the trico
 2. Choose the source by the question. Any question that spans more than one trial goes to the parquet tables, for example "which traits do farmers prefer for sweetpotato in Ghana". Pick the `trial_id` values from `datasets.csv` and filter the tables. Open a trial file only for a question about that one trial. Check `size_mb` first, since files reach 15 MB, and never loop over the whole folder in a conversation.
    If a download fails, say so and work down this list. Release downloads redirect to `release-assets.githubusercontent.com`, which some sandboxes block even when `raw.githubusercontent.com` works, so if the parquet tables fail, fetch the trial files the question needs from their raw links. If those fail too, ask the user to upload the three parquet tables (about 7 MB in all), or the one or two trial files a single-trial question needs. Never restrict the user to one format, and never fill the gap with literature or estimates.
 3. Inside a file, read `metadata` first. It names the genotypes, their roles (for example release candidate or local check), the variables and the funders.
-4. The files hold observations only, with no model results. To say which genotype performed best for a trait, give the user R code (below) that fits Plackett-Luce models on the rankings in `plot_data`, rather than computing by hand. Write R with `=` for assignment.
+4. The files hold observations only, with no model results. To say which genotype performed best for a trait, fit Plackett-Luce models on the rankings in `plot_data` and show the code, rather than computing by hand. Run the Python code below by default. Use the R code only when R is already installed with its packages, or when the user asks for R, and never install R. If you can run neither, give the user the code and say that no result was computed. Write R with `=` for assignment.
 5. Never invent a trial, genotype, trait or number. If `datasets.csv` has nothing that fits, say so, and point to [tricot-protocols](https://github.com/AgrDataSci/tricot-protocols) or [tricot-knowledge-base](https://github.com/AgrDataSci/tricot-knowledge-base) if the question is really about methods or published results.
 
 ## Structure of a trial file
@@ -100,7 +100,14 @@ R = plots[plots$value_type == "rank" & !grepl("_vs_local$", plots$trait) & plots
 
 ## Load and model the rankings in Python
 
-Where R cannot run, use the Python ports of maniva, [pygosset](https://github.com/AgrDataSci/pygosset) and [pyPlackettLuce](https://github.com/AgrDataSci/pyPlackettLuce). They mirror gosset and PlackettLuce, so the R code above translates line by line. Install them with `pip install "pygosset[plot] @ git+https://github.com/AgrDataSci/pygosset" pyarrow` and say in the answer that the result comes from the Python ports, with their versions.
+This is the default for agents. It uses the Python ports of maniva, [pygosset](https://github.com/AgrDataSci/pygosset) and [pyPlackettLuce](https://github.com/AgrDataSci/pyPlackettLuce), which mirror gosset and PlackettLuce, so the R code above translates line by line. Install them at the commits the tricot-analysis-workflows parity tests passed with, in two steps, since pygosset asks for the newest pyPlackettLuce.
+
+```sh
+pip install -r https://raw.githubusercontent.com/AgrDataSci/tricot-analysis-workflows/main/requirements-python.txt
+pip install --no-deps -r https://raw.githubusercontent.com/AgrDataSci/tricot-analysis-workflows/main/requirements-pygosset.txt
+```
+
+Say in the answer that the result comes from the Python ports, with their versions.
 
 ```python
 import json, urllib.request
