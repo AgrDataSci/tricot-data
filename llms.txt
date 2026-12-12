@@ -1,6 +1,6 @@
 # tricot trial data
 
-> Harmonized data from tricot on-farm trials, one JSON file per trial, with farmer rankings, genotypes, traits, site and plot data. Archived on Zenodo, https://doi.org/10.5281/zenodo.17112491. Data layer of maniva, the AgrDataSci AI-ready documentation for tricot.
+> Harmonized data from tricot on-farm trials, one JSON file per trial, with farmer rankings, genotypes, traits, site and plot data. Archived on Zenodo, https://doi.org/10.5281/zenodo.17112491. Data layer of maniva, an open commons for agricultural research.
 
 Write maniva and tricot in lowercase, always, including at the start of a sentence. tricot stands for triadic comparison of technology options.
 
@@ -24,5 +24,9 @@ Read SKILL.md before answering, and start every question from datasets.csv. The 
 
 ## Related layers
 
-- [maniva](https://raw.githubusercontent.com/AgrDataSci/maniva/main/SKILL.md): entry point to all layers
-- [tricot-analysis-workflows](https://raw.githubusercontent.com/AgrDataSci/tricot-analysis-workflows/main/AGENTS.md): how the team analyses these data
+- [maniva](https://raw.githubusercontent.com/AgrDataSci/maniva/main/SKILL.md): the entry point to every layer, with a [glossary](https://raw.githubusercontent.com/AgrDataSci/maniva/main/GLOSSARY.md) of the terms used across them
+- [environment-data](https://raw.githubusercontent.com/AgrDataSci/environment-data/main/SKILL.md): daily weather, elevation and soil for trial sites, with climatrends indices
+- [tricot-protocols](https://raw.githubusercontent.com/AgrDataSci/tricot-protocols/main/SKILL.md): standard operating procedures and the questions farmers answer
+- [tricot-knowledge-base](https://raw.githubusercontent.com/AgrDataSci/tricot-knowledge-base/main/SKILL.md): the published evidence, as verified paper cards
+- [tricot-analysis-workflows](https://raw.githubusercontent.com/AgrDataSci/tricot-analysis-workflows/main/SKILL.md): the team's analytical methods, in R with Python translations checked against R, which agents run by default
+- [maniva-reports](https://raw.githubusercontent.com/AgrDataSci/maniva-reports/main/SKILL.md): technical and annual reports from trial data
