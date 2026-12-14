@@ -230,13 +230,13 @@ For more information, check the [gosset package documentation](https://agrdatasc
 
 ## Analysis tables (parquet)
 
-Each release also carries every trial in three parquet tables, built from the JSON by [`script/build-parquet.py`](script/build-parquet.py). Until v2 is tagged, the links below point to the `dev` pre-release, rebuilt on every push to `main`:
+Each release carries every trial in three parquet tables, built from the JSON by [`script/build-parquet.py`](script/build-parquet.py). The links below always point to the latest release, so the tables match a versioned record on Zenodo. The `dev` pre-release holds a rolling build of `main` for the data managers.
 
 | Table | One row per | Source in the JSON |
 |---|---|---|
-| [`plots.parquet`](https://github.com/AgrDataSci/tricot-data/releases/download/dev/plots.parquet) | plot, collection moment and trait | `plot_data` |
-| [`sites.parquet`](https://github.com/AgrDataSci/tricot-data/releases/download/dev/sites.parquet) | site | `site_data` |
-| [`variables.parquet`](https://github.com/AgrDataSci/tricot-data/releases/download/dev/variables.parquet) | trial and variable | `metadata.variables` |
+| [`plots.parquet`](https://github.com/AgrDataSci/tricot-data/releases/latest/download/plots.parquet) | plot, collection moment and trait | `plot_data` |
+| [`sites.parquet`](https://github.com/AgrDataSci/tricot-data/releases/latest/download/sites.parquet) | site | `site_data` |
+| [`variables.parquet`](https://github.com/AgrDataSci/tricot-data/releases/latest/download/variables.parquet) | trial and variable | `metadata.variables` |
 
 Columns are those of the JSON plus `trial_id`, so `rank_tricot2()` reads the plots table as it reads `plot_data`. Use them to pool trials or to filter on site variables. The JSON stays the full record, with the metadata the tables leave out.
 
@@ -246,19 +246,20 @@ The data are maintained by the tricot data managers. If something looks wrong, [
 
 ## Citation
 
-The dataset is archived on [Zenodo](https://doi.org/10.5281/zenodo.17112491). This DOI always resolves to the latest version.
+The dataset is archived on [Zenodo](https://doi.org/10.5281/zenodo.17112491). This DOI always resolves to the latest version. Each version also has its own DOI, shown on its Zenodo record. Cite the version you used and name this DOI, so others can find the current one.
 
 > The dataset is dedicated to the public domain under [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/). You can use it without restriction. Please cite it, and the publications named in each trial's metadata, so that the farmers, data producers and funders behind the trials get credit.
 
-de Sousa, K., Laporte, M.-A., Abate, L., Abdulmalik, R. O., Abidin, E., Abolore, B., Achigan-Dako, E. G., Adonia, J., Agawini, J., Aglinglo, L. A., Aguilar, A., Ahmed, H. O., Andrade Lopez, R. S., Angudubo, S., Arnaud, E., Asirifi, O., Assefa, T. M., Atieno, E. O., Atieno, M., Attamah, P., … van Etten, J. (2025). Global multi-crop agricultural trial data supported by citizen science [Dataset]. Zenodo. https://doi.org/10.5281/zenodo.17112491
+de Sousa, K., Laporte, M.-A., Abate, L., Abdulmalik, R. O., Abidin, E., Abolore, B., Achigan-Dako, E. G., Adonia, J., Agawini, J., Aglinglo, L. A., Aguilar, A., Ahmed, H. O., Andrade Lopez, R. S., Angudubo, S., Arnaud, E., Asirifi, O., Assefa, T. M., Atieno, E. O., Atieno, M., Attamah, P., … van Etten, J. (2026). Global multi-crop agricultural trial data supported by citizen science (Version v1.9.0) [Dataset]. Zenodo. https://doi.org/10.5281/zenodo.17112491
 
 ### BibTeX (dataset)
 
 ``` bibtex
-@dataset{desousa_tricot_2025,
+@dataset{desousa_tricot_2026,
   author       = {de Sousa, Kauê and Laporte, Marie-Angélique and Abate, Legesse and Abdulmalik, Rekiya O. and Abidin, Erna and Abolore, Bello and Achigan-Dako, Enoch G. and Adonia, Joseph and Agawini, Jonathan and Aglinglo, Lys Amavi and Aguilar, Amilcar and Ahmed, Hauwa Oziohu and Andrade Lopez, Robert Santiago and Angudubo, Stephen and Arnaud, Elizabeth and Asirifi, Ophelia and Assefa, Teshale M. and Atieno, Elly Ouma and Atieno, Mary and Attamah, Patrick and Ayenan, Mathieu and … and van Etten, Jacob},
   title        = {Global multi-crop agricultural trial data supported by citizen science},
-  year         = {2025},
+  year         = {2026},
+  version      = {v1.9.0},
   publisher    = {Zenodo},
   doi          = {10.5281/zenodo.17112491},
   url          = {https://doi.org/10.5281/zenodo.17112491},

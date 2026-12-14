@@ -1,9 +1,9 @@
 {
   "title": "Global multi-crop agricultural trial data supported by citizen science",
   "upload_type": "dataset",
-  "description": "The triadic comparison of technologies (tricot) is a citizen science approach for testing technology options in their target environments, which has been applied to on-farm testing of crop varieties. In the approach, participants are invited to test a anonymous set of three technologies (out of a larger number, generally between 5 to 20) randomly assigned. Between 2011 and 2025 the tricot approach was applied in more than 25 countries across Africa, Asia, Europe and Latin America with more than 30 crops.",
-  "publication_date": "2025-09-10",
-  "version": "v0.4",
+  "description": "The triadic comparison of technology options (tricot) is a citizen science approach for testing technology options in their target environments, which has been applied to on-farm testing of crop varieties. ‘Triadic’ refers to the sets of three technology options that are compared by each participant. In the approach, participants are invited to test an anonymous set of three technologies (out of a larger number, generally between 5 to 20) randomly assigned. Between 2011 and 2025 the tricot approach was applied in more than 25 countries across Africa, Asia, Europe and Latin America with more than 30 crops. Version v1.9.0 holds 522 trials and 87,840 sites across 46 crops in 20 countries, from 21 data producers, one JSON file per trial, with 34 researcher-managed companion trials and the plots, sites and variables tables in Parquet.",
+  "publication_date": "2026-12-14",
+  "version": "v1.9.0",
   "language": "eng",
   "license": "cc0-1.0",
   "access_right": "open",

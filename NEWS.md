@@ -1,9 +1,13 @@
 # Changelog
 
-## Unreleased
+## v1.9.0 (14 December 2026)
 
-To be released with the next batch of trials.
+An interim release before v2.0.0. It carries the plots, sites and variables tables in Parquet as release assets, so the maniva benchmark runs on a fixed version of the data. v2.0.0 follows with the next batch of trials.
 
+- `metadata/tricot-trial.schema.json` defines each study type. Only on-farm studies are field trials of farmer-grown plots, and consumer and concept tests are to be left out of analyses of field performance. The allowed values are unchanged and every file still passes.
+- `companion/links.csv` writes `linked_sites` and `shared_villages` as whole numbers (`0`, not `0.0`). The links are unchanged.
+- `SKILL.md`, `AGENTS.md`, the README and `llms.txt` fetch the Parquet tables from the latest release (`releases/latest/download/`) instead of the rolling `dev` pre-release, which stays for the data managers. The TARI groundnut station trials stay out of this release.
+- `CITATION.cff`, `.zenodo.json` and the README citation carry version v1.9.0. The Zenodo description now expands tricot as triadic comparison of technology options and states the size of this version.
 - `SKILL.md` makes Python the default for agents. They fit Plackett-Luce models with the Python ports and show the code, rather than handing over R code, and use R only when it is already installed or the user asks for it. The ports install at the commits pinned in tricot-analysis-workflows, and the Python example runs with them.
 - The six Seeds for Needs durum wheat trials of Ethiopia of 2013 to 2015 name the paper that analyses them, de Sousa et al. (2021) in Communications Biology, https://doi.org/10.1038/s42003-021-02463-w. The README, `SKILL.md` and the data paper now say that these trials rank four entries per farm, 1 to 4, and that five farms with three ranks are published as recorded.
 - The Rwanda cassava and potato trials join the release. They are the cassava trial of season 2021A of IITA and RAB (CASS21A, 160 farms, with the RHoMIS household covariates), the cassava ugali consumer test CassCons22 of RAB (118 consumers), the RAB potato trials of seasons 2021A and 2021B (150 farms each) and the RAB potato consumer test of 2021 (110 consumers). RAB is new among the data producers of the release. The One Acre Fund potato trial of the 2027A season stays out while its season runs.

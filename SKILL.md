@@ -20,7 +20,7 @@ Write maniva and tricot in lowercase, always. That holds in headings, table cell
 | [metadata/data-dictionary.csv](https://raw.githubusercontent.com/AgrDataSci/tricot-data/main/metadata/data-dictionary.csv) | Definition of every field in a trial file | When the user asks what a field means |
 | [metadata/tricot-trial.schema.json](https://raw.githubusercontent.com/AgrDataSci/tricot-data/main/metadata/tricot-trial.schema.json) | JSON Schema of a trial file, release schema v3.0 | When the user wants to validate or parse files programmatically |
 | `data/<crop>/<crop>-<iso3>-<trial_id>.json` | The trial itself, raw URL `https://raw.githubusercontent.com/AgrDataSci/tricot-data/main/` followed by the `path` in `datasets.csv` | Only the trials the question needs |
-| [plots.parquet](https://github.com/AgrDataSci/tricot-data/releases/download/dev/plots.parquet), [sites.parquet](https://github.com/AgrDataSci/tricot-data/releases/download/dev/sites.parquet), [variables.parquet](https://github.com/AgrDataSci/tricot-data/releases/download/dev/variables.parquet) | Every trial in three tables keyed by `trial_id`: `plot_data`, `site_data` and `metadata.variables`, columns unchanged. About 7 MB together | First, for any question that spans more than one trial (a crop, a country, a region, several seasons) or filters on site variables (gender, region) that `datasets.csv` does not hold |
+| [plots.parquet](https://github.com/AgrDataSci/tricot-data/releases/latest/download/plots.parquet), [sites.parquet](https://github.com/AgrDataSci/tricot-data/releases/latest/download/sites.parquet), [variables.parquet](https://github.com/AgrDataSci/tricot-data/releases/latest/download/variables.parquet) | Every trial in three tables keyed by `trial_id`: `plot_data`, `site_data` and `metadata.variables`, columns unchanged. About 7 MB together | First, for any question that spans more than one trial (a crop, a country, a region, several seasons) or filters on site variables (gender, region) that `datasets.csv` does not hold |
 
 Take the path from `datasets.csv` and never compose a file name. `metadata.variables` inside each file defines every column.
 
@@ -86,7 +86,7 @@ library("nanoparquet")
 
 get = function(name) {
   f = tempfile(fileext = ".parquet")
-  download.file(paste0("https://github.com/AgrDataSci/tricot-data/releases/download/dev/", name, ".parquet"), f, mode = "wb")
+  download.file(paste0("https://github.com/AgrDataSci/tricot-data/releases/latest/download/", name, ".parquet"), f, mode = "wb")
   read_parquet(f)
 }
 plots = get("plots")
@@ -130,8 +130,8 @@ R = {k: rank_tricot2(x, items="genotype_name", input="value", id="site_id")
 mod = {k: PlackettLuce(r) for k, r in R.items()}
 
 # pooled trials, from the parquet tables
-plots = pd.read_parquet("https://github.com/AgrDataSci/tricot-data/releases/download/dev/plots.parquet")
-sites = pd.read_parquet("https://github.com/AgrDataSci/tricot-data/releases/download/dev/sites.parquet")
+plots = pd.read_parquet("https://github.com/AgrDataSci/tricot-data/releases/latest/download/plots.parquet")
+sites = pd.read_parquet("https://github.com/AgrDataSci/tricot-data/releases/latest/download/sites.parquet")
 ```
 
 For linking trials with climate, soil or other environmental data, and for the team's analytical approaches, follow [tricot-analysis-workflows](https://github.com/AgrDataSci/tricot-analysis-workflows).
@@ -150,7 +150,7 @@ For linking trials with climate, soil or other environmental data, and for the t
 - One file has `type` "concept testing" in `datasets.csv`. Its items are product concepts shown in videos, not varieties, and no crop was grown. A ranking is a stated preference about a description. Never pool it with variety trials, and never report a concept as a variety.
 - Nine files have `type` "consumer testing" in `datasets.csv`. Consumers tasted three samples, boiled sweetpotato roots, cassava eba, cassava ugali or potato, and ranked them; no farmer grew them. Never pool them with field trials. The eba files also hold laboratory measurements of the same genotypes in `genotype_data`.
 - The upland rice trial of Madagascar (`6f43f975e46v`, `management` "researcher-managed") is not a tricot trial. Each farmer saw 4 to 21 varieties and chose the three most preferred per criterion; every other variety present has rank 4, a tie that orders none of them. Do not pass its ranks to `rank_tricot2()` as triads. Treat them as top-three choices with a tied remainder, and use its measured `yield` and phenology for performance. Rank rows carry the variety code in `plot`. Parentage of every variety is in `metadata.genotypes`.
-- The Parquet tables sit on the `dev` pre-release until v2. It is rebuilt on every push to `main` and has no DOI of its own, so state the build date of the tables you read and cite the concept DOI 10.5281/zenodo.17112491.
+- The Parquet tables come from the latest release. State the release version you read (its tag on GitHub, from v1.9.0 on), cite the version DOI of that release and name the concept DOI 10.5281/zenodo.17112491.
 - Data were collected by many partners for different purposes. Say which institute produced a trial when you report its results.
 
 ## Maps
