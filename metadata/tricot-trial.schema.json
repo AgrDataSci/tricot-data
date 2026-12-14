@@ -601,12 +601,28 @@
           "type": "string"
         },
         "type": {
-          "enum": [
-            "on-farm",
-            "consumer testing",
-            "concept testing",
-            "participatory varietal selection, mother trial",
-            "on-station breeding trial"
+          "description": "Kind of study. Only on-farm studies are field trials of farmer-grown plots; leave consumer and concept tests out of analyses of field performance.",
+          "oneOf": [
+            {
+              "const": "on-farm",
+              "description": "Tricot trial: each farmer grows a small set of genotypes, usually three, in plots on their own farm and ranks them. Sites are farms and plot observations are of plants in the field."
+            },
+            {
+              "const": "consumer testing",
+              "description": "Consumers taste or inspect products made from the genotypes, such as boiled roots or a processed food, and rank them. Nothing is grown in the test: sites are tasting sessions, and unit_of_analysis names the product. Not a field trial."
+            },
+            {
+              "const": "concept testing",
+              "description": "Participants rank descriptions or videos of products that do not exist yet, such as future varieties or farm designs. The concepts are entered as genotypes with role product concept. Nothing is grown: sites are interviews. Not a field trial."
+            },
+            {
+              "const": "participatory varietal selection, mother trial",
+              "description": "Researcher-managed trial on a host farm with one plot per variety, many varieties per farm, measured traits and yield and no farmer rankings. Companion data to tricot trials."
+            },
+            {
+              "const": "on-station breeding trial",
+              "description": "Replicated researcher-managed breeding trial at a research station, with genotypes also tested in tricot trials. Companion data to tricot trials."
+            }
           ]
         },
         "objective": {
