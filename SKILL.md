@@ -150,7 +150,7 @@ For linking trials with climate, soil or other environmental data, and for the t
 - One file has `type` "concept testing" in `datasets.csv`. Its items are product concepts shown in videos, not varieties, and no crop was grown. A ranking is a stated preference about a description. Never pool it with variety trials, and never report a concept as a variety.
 - Nine files have `type` "consumer testing" in `datasets.csv`. Consumers tasted three samples, boiled sweetpotato roots, cassava eba, cassava ugali or potato, and ranked them; no farmer grew them. Never pool them with field trials. The eba files also hold laboratory measurements of the same genotypes in `genotype_data`.
 - The upland rice trial of Madagascar (`6f43f975e46v`, `management` "researcher-managed") is not a tricot trial. Each farmer saw 4 to 21 varieties and chose the three most preferred per criterion; every other variety present has rank 4, a tie that orders none of them. Do not pass its ranks to `rank_tricot2()` as triads. Treat them as top-three choices with a tied remainder, and use its measured `yield` and phenology for performance. Rank rows carry the variety code in `plot`. Parentage of every variety is in `metadata.genotypes`.
-- The Parquet tables come from the latest release. State the release version you read (its tag on GitHub, from v1.9.0 on), cite the version DOI of that release and name the concept DOI 10.5281/zenodo.17112491.
+- The Parquet tables come from the latest release. State the release version you read (its tag on GitHub, from v1.9.0 on) and cite the concept DOI 10.5281/zenodo.17112491.
 - Data were collected by many partners for different purposes. Say which institute produced a trial when you report its results.
 
 ## Maps

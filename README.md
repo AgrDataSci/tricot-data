@@ -246,7 +246,7 @@ The data are maintained by the tricot data managers. If something looks wrong, [
 
 ## Citation
 
-The dataset is archived on [Zenodo](https://doi.org/10.5281/zenodo.17112491). This DOI always resolves to the latest version. Each version also has its own DOI, shown on its Zenodo record. Cite the version you used and name this DOI, so others can find the current one.
+The dataset is archived on [Zenodo](https://doi.org/10.5281/zenodo.17112491). This DOI always resolves to the latest version. Cite this DOI and name the version you used, for example v1.9.0.
 
 > The dataset is dedicated to the public domain under [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/). You can use it without restriction. Please cite it, and the publications named in each trial's metadata, so that the farmers, data producers and funders behind the trials get credit.
 

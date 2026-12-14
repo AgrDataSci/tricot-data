@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+- The README and `SKILL.md` ask users to cite the concept DOI, https://doi.org/10.5281/zenodo.17112491, and name the version they used, rather than a version DOI.
+
 ## v1.9.0 (14 December 2026)
 
 An interim release before v2.0.0. It carries the plots, sites and variables tables in Parquet as release assets, so the maniva benchmark runs on a fixed version of the data. v2.0.0 follows with the next batch of trials.
