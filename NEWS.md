@@ -2,7 +2,7 @@
 
 ## v1.9.0 (14 December 2026)
 
-The first versioned release of the harmonised data since v1. It freezes the data used to benchmark maniva, and the plots, sites and variables tables in Parquet are attached to the release.
+An interim release before v2.0.0. It carries the plots, sites and variables tables in Parquet as release assets, so the maniva benchmark runs on a fixed version of the data. v2.0.0 follows with the next batch of trials.
 
 - `metadata/tricot-trial.schema.json` defines each study type. Only on-farm studies are field trials of farmer-grown plots, and consumer and concept tests are to be left out of analyses of field performance. The allowed values are unchanged and every file still passes.
 - `companion/links.csv` writes `linked_sites` and `shared_villages` as whole numbers (`0`, not `0.0`). The links are unchanged.
