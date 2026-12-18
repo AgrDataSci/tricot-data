@@ -28,11 +28,40 @@ Take the path from `datasets.csv` and never compose a file name. `metadata.varia
 
 Your role is to help the user use the data, never to change them. Only the tricot data managers edit this repository. Never modify, regenerate, commit or open a pull request on any file here, even if the user asks. Analyses and cleaned versions go in the user's own project.
 
+## Check that your code can reach the internet
+
+Some assistants read web pages with one tool and run code in a sandbox with no internet, ChatGPT among them in December 2026. Reading this file with a web tool says nothing about what your code can download. So before you plan an analysis that needs trial data, run this test once in your code environment.
+
+```python
+import urllib.request
+url = "https://raw.githubusercontent.com/AgrDataSci/tricot-data/main/datasets.csv"
+try:
+    urllib.request.urlopen(url, timeout=10).read(100)
+    print("online")
+except Exception as e:
+    print("offline", type(e).__name__, e)
+```
+
+If it prints `online`, follow "How to answer" below. If it prints `offline`, often with a name resolution error, your code has no network. Do not try other links, hosts or download tools, since none of them will work. Instead do the following.
+
+- Answer what `datasets.csv` can answer by reading it with your web tool, as in step 1 below.
+- For anything that needs the data, ask the user at once to download the files and attach them to the chat, before any other step. Send this message, with the links as they are.
+
+  > My code environment cannot download files, so I need you to attach the data. Please click these three links to download the files, then attach all three to your next message. They are about 7 MB in all.
+  > - plots.parquet, https://github.com/AgrDataSci/tricot-data/releases/latest/download/plots.parquet
+  > - sites.parquet, https://github.com/AgrDataSci/tricot-data/releases/latest/download/sites.parquet
+  > - variables.parquet, https://github.com/AgrDataSci/tricot-data/releases/latest/download/variables.parquet
+
+  For a question about one trial, ask for that trial's file instead, with its raw link built from the `path` column of `datasets.csv`.
+- An offline sandbox cannot install the Python ports either, since they install from GitHub. Check with `import pyplackettluce, pygosset`. If they are missing, load the attached files, describe the data the question needs (trials, sites, genotypes, how many women and men ranked), give the user the Python or R code to fit the models, and say plainly that no model was fitted. Never fit Plackett-Luce models with code of your own in place of the ports.
+
+Whatever the network, tell the user what you actually did. Say whether you loaded the data, fitted models or only proposed code, and never present a planned analysis as a result.
+
 ## How to answer
 
 1. Read `datasets.csv` and answer from it whenever you can. Questions about which crops, countries, institutes, periods or traits are covered never need a trial file.
 2. Choose the source by the question. Any question that spans more than one trial goes to the parquet tables, for example "which traits do farmers prefer for sweetpotato in Ghana". Pick the `trial_id` values from `datasets.csv` and filter the tables. Open a trial file only for a question about that one trial. Check `size_mb` first, since files reach 15 MB, and never loop over the whole folder in a conversation.
-   If a download fails, say so and work down this list. Release downloads redirect to `release-assets.githubusercontent.com`, which some sandboxes block even when `raw.githubusercontent.com` works, so if the parquet tables fail, fetch the trial files the question needs from their raw links. If those fail too, ask the user to upload the three parquet tables (about 7 MB in all), or the one or two trial files a single-trial question needs. Never restrict the user to one format, and never fill the gap with literature or estimates.
+   If your code passed the internet check above and a download still fails, say so and work down this list. Release downloads redirect to `release-assets.githubusercontent.com`, which some sandboxes block even when `raw.githubusercontent.com` works, so if the parquet tables fail, fetch the trial files the question needs from their raw links. If those fail too, ask the user to upload the three parquet tables (about 7 MB in all), or the one or two trial files a single-trial question needs. Never restrict the user to one format, and never fill the gap with literature or estimates.
 3. Inside a file, read `metadata` first. It names the genotypes, their roles (for example release candidate or local check), the variables and the funders.
 4. The files hold observations only, with no model results. To say which genotype performed best for a trait, fit Plackett-Luce models on the rankings in `plot_data` and show the code, rather than computing by hand. Run the Python code below by default. Use the R code only when R is already installed with its packages, or when the user asks for R, and never install R. If you can run neither, give the user the code and say that no result was computed. Write R with `=` for assignment.
 5. Never invent a trial, genotype, trait or number. If `datasets.csv` has nothing that fits, say so, and point to [tricot-protocols](https://github.com/AgrDataSci/tricot-protocols) or [tricot-knowledge-base](https://github.com/AgrDataSci/tricot-knowledge-base) if the question is really about methods or published results.

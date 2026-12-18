@@ -3,6 +3,7 @@
 ## Unreleased
 
 - The README and `SKILL.md` ask users to cite the concept DOI, https://doi.org/10.5281/zenodo.17112491, and name the version they used, rather than a version DOI.
+- `SKILL.md` and `AGENTS.md` ask agents to test once whether their code can reach the internet before they fetch data. Agents whose code runs offline, as ChatGPT's did in a maniva feedback session, ask the user at once to attach the three Parquet tables with a ready message and links, rather than trying every route first. They also check that the Python ports are installed, say so when no model could be fitted, and tell the user whether they loaded data, fitted models or only proposed code.
 
 ## v1.9.0 (14 December 2026)
 
